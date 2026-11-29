@@ -581,8 +581,9 @@ El diseño de las entrevistas semiestructuradas tiene como propósito validar en
   * Edad: 26 años
   * Fecha: 14 de septiembre de 2026
   * Duración: 22 minutos
-  
-<img src="./assets/Entrevista 1.png">
+  * Video (Microsoft Stream): [Entrevista 1.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202117303_upc_edu_pe/IQBdrQwVtwOfQIQwWLHtzxydAUdntpiOjmXzsnNojMcGc4I)
+
+<img src="./assets/Entrevista 1.png" alt="Captura de la entrevista a Valeria Ramos Benavides">
 
 ### 2.2.3. Análisis de entrevistas.
 
