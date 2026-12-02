@@ -49,6 +49,7 @@ Teves Samaniego, Joan Fernando (U202117303)
 | **1.0.0** | 19/09/2026 | Alvarado, Duran, Nakasone, Teves | Entrega inicial del Primer Hito (TB1). Incorporación de Carátula, Capítulo I (Startup Profile y Solution Profile con Lean UX), Capítulo II (Requirements Elicitation & Analysis con Needfinding y Lenguaje Ubicuo), Capítulo III (Requirements Specification con User Stories e Impact Mapping), Capítulo IV (Strategic-Level Software Design con ADD, DDD y C4 Model), Conclusiones iniciales, Bibliografía preliminar y sustento del Student Outcome ABET 3 para TB1. |
 | **1.1.0** | 09/10/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Segundo Hito (TP1). Incorporación del Capítulo V (Tactical-Level Software Design con descomposición por capas, diagramas de componentes C4, diagramas de clases y diseño de base de datos para los cuatro Bounded Contexts) y Capítulo VI (Solution UX Design con guías de estilo visual, arquitectura de información, wireframes y mock-ups de Landing Page, y wireframes y diagramas de wireflow para aplicaciones móviles y WebAR). Actualización y avance de Conclusiones y Recomendaciones, ordenamiento formal de Bibliografía bajo estándar APA, y expansión acumulativa de la sección Student Outcome y Project Report Collaboration Insights para el hito TP1. |
 | **1.2.0** | 15/11/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Tercer Hito (TB2). Incorporación de las secciones 6.4.3 (Applications Mock-ups), 6.4.4 (Applications User Flow Diagrams) y 6.5 (Applications Prototyping), y del Capítulo VII (Software Configuration Management, Sprint 1 con planning, backlog y evidencias de desarrollo, pruebas, ejecución, documentación de servicios y despliegue, y Video About-the-Product). Primera versión desplegada de Landing Page, AR Viewer, Platter Admin y Web Services. Actualización de Conclusiones, Recomendaciones, Bibliografía, Anexos, Student Outcome y Project Report Collaboration Insights para el hito TB2. |
+| **1.3.0** | 01/12/2026 | Teves (avance TF1) | Avance del Cuarto Hito (TF1): actualización de Software Configuration Management (7.1) acorde a `platter` `v1.0.0` (`eb3c792`); incorporación del Sprint 2 (7.2.2.1–7.2.2.8) con evidencia de desarrollo, pruebas BDD reales con Cucumber, biblioteca de 27 modelos 3D, US20 (pagos simulados y método enmascarado), exportación CSV, `i18n` (`en_US` por defecto y `es_419`), Swagger UI desplegado en producción, capturas de ejecución en Render y métricas de colaboración en GitHub; actualización de Student Outcome (TF1). |
 
 # Project Report Collaboration Insights
 
@@ -159,6 +160,15 @@ El equipo mantuvo una participación activa y equitativa en la redacción, diagr
       - [7.2.1.6. Services Documentation Evidence for Sprint Review](#7216-services-documentation-evidence-for-sprint-review)
       - [7.2.1.7. Software Deployment Evidence for Sprint Review](#7217-software-deployment-evidence-for-sprint-review)
       - [7.2.1.8. Team Collaboration Insights during Sprint](#7218-team-collaboration-insights-during-sprint)
+    - [7.2.2. Sprint 2](#722-sprint-2)
+      - [7.2.2.1. Sprint Planning 2](#7221-sprint-planning-2)
+      - [7.2.2.2. Sprint Backlog 2](#7222-sprint-backlog-2)
+      - [7.2.2.3. Development Evidence for Sprint Review](#7223-development-evidence-for-sprint-review)
+      - [7.2.2.4. Testing Suite Evidence for Sprint Review](#7224-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.5. Execution Evidence for Sprint Review](#7225-execution-evidence-for-sprint-review)
+      - [7.2.2.6. Services Documentation Evidence for Sprint Review](#7226-services-documentation-evidence-for-sprint-review)
+      - [7.2.2.7. Software Deployment Evidence for Sprint Review](#7227-software-deployment-evidence-for-sprint-review)
+      - [7.2.2.8. Team Collaboration Insights during Sprint](#7228-team-collaboration-insights-during-sprint)
   - [7.4. Video About-the-Product](#74-video-about-the-product)
 - [Conclusiones](#conclusiones)
 - [Recomendaciones](#recomendaciones)
@@ -177,8 +187,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :--- | :--- | :--- |
-| **Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | **Alvarado De La Cruz, Juan Carlos**<br>*TB1*<br>Expuse ante el equipo y en el video de sustentación los fundamentos de la descomposición estratégica bajo Domain-Driven Design (DDD), justificando la delimitación de Bounded Contexts y la implementación de una Capa Anticorrupción (ACL) para la integración con Google Gemini. Adapté el lenguaje técnico para comunicar claramente cómo la arquitectura soporta los requerimientos de negocio de restaurantes e inversionistas.<br>*TP1*<br>Sustenté ante el equipo y en las sesiones de revisión técnica las decisiones de diseño táctico para los Bounded Contexts de Catálogo y Análisis con IA, explicando con claridad la segregación en capas (Domain, Application, Infrastructure e Interfaces) y el uso de patrones de arquitectura hexagonal. Adapté la explicación técnica para justificar ante los evaluadores cómo el diseño por componentes desacopla los servicios y garantiza mantenibilidad a largo plazo.<br>*TB2*<br>Expuse en la Sprint Review del Sprint 1 el funcionamiento del análisis gastronómico con IA, explicando con una demostración en vivo cómo el Circuit Breaker evita que una caída de Gemini bloquee al dueño y lo deriva a la carga manual. Adapté la explicación para que perfiles no técnicos entendieran el beneficio de esta decisión.<br><br>**Duran Diaz, Antonio Rodrigo**<br>*TB1*<br>Participé activamente en las sesiones de discusión grupal y en la grabación del video de presentación de la entrega, explicando con objetividad los escenarios de atributos de calidad priorizados en Attribute-Driven Design (ADD) y cómo la infraestructura en la nube de AWS responde a las demandas de alta concurrencia en horas pico.<br>*TP1*<br>Presenté y argumenté de forma estructurada los diagramas de base de datos relacionales y el modelado de entidades de persistencia para los contextos de AR Dining Experience y Restaurant Management. Transmití con objetividad a los integrantes y docentes los criterios de normalización, llaves foráneas e índices seleccionados para asegurar tiempos de respuesta óptimos en consultas concurrentes.<br>*TB2*<br>Presenté al equipo el prototipo de Platter Admin y Platter AR Viewer en el video de la sección 6.5, recorriendo los User Flows de registro de un plato, mesas y QR, control de disponibilidad y vista en AR. En la Sprint Review expliqué el flujo de mesas y códigos QR, por qué cada QR usa un token aleatorio no secuencial y cómo los límites de cada plan protegen el modelo de negocio.<br><br>**Nakasone Gomes, Marco Antonio**<br>*TB1*<br>Presenté oralmente en las reuniones de sincronización y en la exposición grabada los resultados del análisis de problemáticas del sector gastronómico y los supuestos de Lean UX, transmitiendo con claridad a perfiles tanto técnicos como de negocio el valor de la proyección en Realidad Aumentada sin fricción para el comensal.<br>*TP1*<br>Expuse en las reuniones de sincronización y preparación de la sustentación la propuesta integral de UX/UI, explicando con fundamentos el sistema de diseño (Material Design 3), las decisiones de la escala tipográfica y los contrastes cromáticos bajo WCAG 2.1 AA. Detallé con precisión el valor de negocio de los wireflows diseñados, demostrando cómo reducen la fricción cognitiva tanto para administradores de restaurante como para comensales.<br>*TB2*<br>Conduje la demostración de la Landing Page y del AR Viewer desplegados en la Sprint Review, explicando en lenguaje sencillo cómo proyectar un plato a escala real sin instalar aplicaciones y cómo el despliegue en la nube permite probarlo desde cualquier celular.<br><br>**Teves Samaniego, Joan Fernando**<br>*TB1*<br>Expuse en el video grupal y en las reuniones técnicas los diagramas de interacción y flujo de mensajes mediante Domain Storytelling, describiendo detalladamente la secuencia técnica entre los clientes móviles, las APIs REST y los servicios en la nube de forma estructurada, fluida y comprensible para el equipo evaluador.<br>*TP1*<br>Expliqué oralmente en las sesiones de equipo la dinámica de navegación y los flujos de interacción entre pantallas de la aplicación móvil administrativa y el visor WebAR (WF-01 al WF-04). Articulé con claridad los escenarios alternativos de fallo (como latencia o indisponibilidad temporal de la IA) y su degradación elegante, facilitando la comprensión técnica de los flujos para perfiles de frontend y backend.<br>*TB2*<br>Presenté en la Sprint Review los flujos implementados en Platter Admin (registro de un plato con IA, mesas y QR, métricas), explicando con claridad los caminos alternativos ante fallas de la IA y cómo la app guía al dueño hacia la carga manual. | Durante el desarrollo del hito TB1, el equipo demostró capacidad para transmitir conceptos técnicos complejos de ingeniería de software a diversas audiencias. Se articularon con precisión técnica y pertinencia de negocio las decisiones de diseño estratégico, modelado de dominio y esquemas de infraestructura en la nube. A través de reuniones de retrospectiva internas y la sustentación en video, cada integrante adaptó su registro comunicativo para justificar de forma objetiva la viabilidad técnica y operativa de la solución ante evaluadores académicos y potenciales interesados del sector gastronómico.<br><br>Para el hito TP1, se consolidó la efectividad comunicativa oral al sustentar de manera integrada el diseño táctico por capas y la experiencia de usuario (UX/UI). Mediante reuniones técnicas de diseño y la preparación de la sustentación de hito, cada integrante demostró solvencia para defender alternativas arquitectónicas, justificar decisiones de persistencia relacional y argumentar elecciones de diseño visual frente a criterios de usabilidad, accesibilidad e impacto en el negocio gastronómico.<br><br>En el hito TB2, la comunicación oral se centró en la Sprint Review del Sprint 1: cada integrante demostró en vivo la parte del producto desplegado que implementó y explicó sus decisiones técnicas en un lenguaje comprensible tanto para perfiles técnicos como de negocio. |
-| **Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | **Alvarado De La Cruz, Juan Carlos**<br>*TB1*<br>Redacté y consolidé los capítulos de diseño estratégico en Markdown, elaborando la especificación formal del Context Mapping y los diagramas C4 (Contexto, Contenedores y Despliegue). Cuidé la consistencia del lenguaje ubicuo del proyecto, documentando los contratos de integración y las decisiones arquitectónicas conforme al estándar de ingeniería solicitado.<br>*TP1*<br>Documenté formalmente en Markdown la especificación técnica de la arquitectura táctica de los Bounded Contexts Dish & Menu Catalog Management y AI Gastronomic Analysis, elaborando los diagramas C4 de nivel componente y los diagramas de clases del dominio. Mantuve una redacción rigurosa y libre de ambigüedades, asegurando la correspondencia exacta entre los contratos de dominio y el lenguaje ubicuo.<br>*TB2*<br>Redacté la evidencia de pruebas del backend y la documentación de los Web Services del Sprint 1, describiendo cada endpoint con su verbo, parámetros y ejemplos de respuesta, de forma que pueda ser usada tanto por desarrolladores frontend como por evaluadores.<br><br>**Duran Diaz, Antonio Rodrigo**<br>*TB1*<br>Elaboré las especificaciones técnicas de los escenarios de calidad (Quality Attribute Scenarios) y el Backlog de Drivers Arquitectónicos, documentando de forma estructurada los requisitos de rendimiento, disponibilidad y escalabilidad, así como las tácticas arquitectónicas seleccionadas para mitigarlos.<br>*TP1*<br>Elaboré y documenté las especificaciones técnicas de persistencia del Capítulo V, diseñando los diagramas entidad-relación en Mermaid para cada Bounded Context y redactando las justificaciones técnicas de los esquemas relacionales, tipos de datos, llaves primarias e integridad referencial requerida por la solución.<br>*TB2*<br>Redacté las secciones 6.4.3 (Applications Mock-ups), 6.4.4 (Applications User Flow Diagrams) y 6.5 (Applications Prototyping), manteniendo la trazabilidad de cada pantalla con los wireframes, los wireflows y las User Stories. También documenté la configuración de despliegue en Render y Supabase y estructuré el Sprint Backlog con sus tareas, estimaciones y estados.<br><br>**Nakasone Gomes, Marco Antonio**<br>*TB1*<br>Redacté la caracterización de la startup, la problemática del sector gastronómico, las declaraciones de problema de Lean UX, supuestos e hipótesis. Documenté los hallazgos en tablas y formatos estandarizados dentro del informe, facilitando la comprensión de los dolores del cliente tanto para perfiles de negocio como de desarrollo.<br>*TP1*<br>Redacté integralmente el Capítulo VI de Solution UX Design, documentando las guías de estilo generales (branding, tipografía, paleta accesible WCAG 2.1 AA y espaciados), la arquitectura de información (sistemas de organización, rotulado, búsqueda, navegación y metadatos SEO/ASO) y la justificación de los wireframes y mock-ups de la Landing Page comercial.<br>*TB2*<br>Redacté la sección de Software Configuration Management (herramientas, GitFlow, versionado semántico, Conventional Commits y guías de estilo) y el guion del Video About-the-Product, cuidando un lenguaje claro para públicos técnicos y de negocio.<br><br>**Teves Samaniego, Joan Fernando**<br>*TB1*<br>Documenté la especificación formal de requerimientos mediante To-Be Scenario Mapping, User Stories bajo el formato Gherkin y los diagramas de secuencia de Domain Storytelling en Mermaid. Garanticé que la documentación escrita fuera rigurosa, no ambigua y completamente trazable con los objetivos del sistema.<br>*TP1*<br>Documenté las especificaciones de diseño UX de las aplicaciones (Platter Admin y Platter AR Viewer), elaborando las tablas de mapeo de pantallas hacia User Stories y la especificación detallada de los 4 diagramas de wireflow (happy path y flujos alternativos), asegurando trazabilidad directa con los requerimientos funcionales del Capítulo III.<br>*TB2*<br>Documenté la evidencia de ejecución del Sprint 1 y las pruebas de Platter Admin, describiendo de forma precisa qué vistas se implementaron, qué comportamiento verifica cada prueba y su trazabilidad con las User Stories. | La redacción colaborativa del informe técnico en GitHub bajo estándares de Markdown y conventional commits permitió consolidar un cuerpo documental riguroso, coherente y profesional. Se logró comunicar con claridad el análisis del problema, los modelos formales de dominio y las decisiones de arquitectura de software, empleando notaciones estándar (C4 Model, diagramas UML/secuencia y plantillas Lean UX). El producto escrito evidencia objetividad técnica y una estructura que satisface las exigencias metodológicas del curso y de la práctica profesional de la ingeniería de software.<br><br>En el hito TP1, esta capacidad escrita se fortaleció al integrar especificaciones formales de arquitectura de software a nivel táctico (diagramas de clases y esquemas de base de datos detallados) junto con especificaciones exhaustivas de diseño UX/UI (guías de estilo, metadatos SEO y flujos de pantallas vinculados a historias de usuario). La documentación escrita resultante mantiene uniformidad estilística, rigor técnico y plena trazabilidad metodológica, satisfaciendo los criterios de calidad académica y profesional exigidos por el estándar ABET.<br><br>En el hito TB2, la documentación escrita pasó del diseño a la evidencia: convenciones de gestión de la configuración, backlog del sprint, pruebas automatizadas, contrato de servicios, despliegue reproducible y la documentación de servicios con OpenAPI. El informe permite a un lector técnico reproducir la solución y a un lector de negocio entender su estado real y sus siguientes pasos. |
+| **Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | **Alvarado De La Cruz, Juan Carlos**<br>*TB1*<br>Expuse ante el equipo y en el video de sustentación los fundamentos de la descomposición estratégica bajo Domain-Driven Design (DDD), justificando la delimitación de Bounded Contexts y la implementación de una Capa Anticorrupción (ACL) para la integración con Google Gemini. Adapté el lenguaje técnico para comunicar claramente cómo la arquitectura soporta los requerimientos de negocio de restaurantes e inversionistas.<br>*TP1*<br>Sustenté ante el equipo y en las sesiones de revisión técnica las decisiones de diseño táctico para los Bounded Contexts de Catálogo y Análisis con IA, explicando con claridad la segregación en capas (Domain, Application, Infrastructure e Interfaces) y el uso de patrones de arquitectura hexagonal. Adapté la explicación técnica para justificar ante los evaluadores cómo el diseño por componentes desacopla los servicios y garantiza mantenibilidad a largo plazo.<br>*TB2*<br>Expuse en la Sprint Review del Sprint 1 el funcionamiento del análisis gastronómico con IA, explicando con una demostración en vivo cómo el Circuit Breaker evita que una caída de Gemini bloquee al dueño y lo deriva a la carga manual. Adapté la explicación para que perfiles no técnicos entendieran el beneficio de esta decisión.<br><br>**Duran Diaz, Antonio Rodrigo**<br>*TB1*<br>Participé activamente en las sesiones de discusión grupal y en la grabación del video de presentación de la entrega, explicando con objetividad los escenarios de atributos de calidad priorizados en Attribute-Driven Design (ADD) y cómo la infraestructura en la nube de AWS responde a las demandas de alta concurrencia en horas pico.<br>*TP1*<br>Presenté y argumenté de forma estructurada los diagramas de base de datos relacionales y el modelado de entidades de persistencia para los contextos de AR Dining Experience y Restaurant Management. Transmití con objetividad a los integrantes y docentes los criterios de normalización, llaves foráneas e índices seleccionados para asegurar tiempos de respuesta óptimos en consultas concurrentes.<br>*TB2*<br>Presenté al equipo el prototipo de Platter Admin y Platter AR Viewer en el video de la sección 6.5, recorriendo los User Flows de registro de un plato, mesas y QR, control de disponibilidad y vista en AR. En la Sprint Review expliqué el flujo de mesas y códigos QR, por qué cada QR usa un token aleatorio no secuencial y cómo los límites de cada plan protegen el modelo de negocio.<br><br>**Nakasone Gomes, Marco Antonio**<br>*TB1*<br>Presenté oralmente en las reuniones de sincronización y en la exposición grabada los resultados del análisis de problemáticas del sector gastronómico y los supuestos de Lean UX, transmitiendo con claridad a perfiles tanto técnicos como de negocio el valor de la proyección en Realidad Aumentada sin fricción para el comensal.<br>*TP1*<br>Expuse en las reuniones de sincronización y preparación de la sustentación la propuesta integral de UX/UI, explicando con fundamentos el sistema de diseño (Material Design 3), las decisiones de la escala tipográfica y los contrastes cromáticos bajo WCAG 2.1 AA. Detallé con precisión el valor de negocio de los wireflows diseñados, demostrando cómo reducen la fricción cognitiva tanto para administradores de restaurante como para comensales.<br>*TB2*<br>Conduje la demostración de la Landing Page y del AR Viewer desplegados en la Sprint Review, explicando en lenguaje sencillo cómo proyectar un plato a escala real sin instalar aplicaciones y cómo el despliegue en la nube permite probarlo desde cualquier celular.<br><br>**Teves Samaniego, Joan Fernando**<br>*TB1*<br>Expuse en el video grupal y en las reuniones técnicas los diagramas de interacción y flujo de mensajes mediante Domain Storytelling, describiendo detalladamente la secuencia técnica entre los clientes móviles, las APIs REST y los servicios en la nube de forma estructurada, fluida y comprensible para el equipo evaluador.<br>*TP1*<br>Expliqué oralmente en las sesiones de equipo la dinámica de navegación y los flujos de interacción entre pantallas de la aplicación móvil administrativa y el visor WebAR (WF-01 al WF-04). Articulé con claridad los escenarios alternativos de fallo (como latencia o indisponibilidad temporal de la IA) y su degradación elegante, facilitando la comprensión técnica de los flujos para perfiles de frontend y backend.<br>*TB2*<br>Presenté en la Sprint Review los flujos implementados en Platter Admin (registro de un plato con IA, mesas y QR, métricas), explicando con claridad los caminos alternativos ante fallas de la IA y cómo la app guía al dueño hacia la carga manual.<br>*TF1*<br>Sustenté en las sesiones de revisión del Sprint 2 las decisiones técnicas de cierre del producto: el flujo de suscripción y método de pago enmascarado (US20), la estrategia de internacionalización (`en_US` por defecto y `es_419`) en API, app móvil y web, la cobertura con pruebas de aceptación BDD en Cucumber y la actualización del motor de IA a Gemini 3.5 Flash con respaldo automático. <!-- PENDIENTE Persona 2: agregar bloque *TF1* de los demás integrantes y la conclusión grupal TF1 --> | Durante el desarrollo del hito TB1, el equipo demostró capacidad para transmitir conceptos técnicos complejos de ingeniería de software a diversas audiencias. Se articularon con precisión técnica y pertinencia de negocio las decisiones de diseño estratégico, modelado de dominio y esquemas de infraestructura en la nube. A través de reuniones de retrospectiva internas y la sustentación en video, cada integrante adaptó su registro comunicativo para justificar de forma objetiva la viabilidad técnica y operativa de la solución ante evaluadores académicos y potenciales interesados del sector gastronómico.<br><br>Para el hito TP1, se consolidó la efectividad comunicativa oral al sustentar de manera integrada el diseño táctico por capas y la experiencia de usuario (UX/UI). Mediante reuniones técnicas de diseño y la preparación de la sustentación de hito, cada integrante demostró solvencia para defender alternativas arquitectónicas, justificar decisiones de persistencia relacional y argumentar elecciones de diseño visual frente a criterios de usabilidad, accesibilidad e impacto en el negocio gastronómico.<br><br>En el hito TB2, la comunicación oral se centró en la Sprint Review del Sprint 1: cada integrante demostró en vivo la parte del producto desplegado que implementó y explicó sus decisiones técnicas en un lenguaje comprensible tanto para perfiles técnicos como de negocio. |
+| **Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | **Alvarado De La Cruz, Juan Carlos**<br>*TB1*<br>Redacté y consolidé los capítulos de diseño estratégico en Markdown, elaborando la especificación formal del Context Mapping y los diagramas C4 (Contexto, Contenedores y Despliegue). Cuidé la consistencia del lenguaje ubicuo del proyecto, documentando los contratos de integración y las decisiones arquitectónicas conforme al estándar de ingeniería solicitado.<br>*TP1*<br>Documenté formalmente en Markdown la especificación técnica de la arquitectura táctica de los Bounded Contexts Dish & Menu Catalog Management y AI Gastronomic Analysis, elaborando los diagramas C4 de nivel componente y los diagramas de clases del dominio. Mantuve una redacción rigurosa y libre de ambigüedades, asegurando la correspondencia exacta entre los contratos de dominio y el lenguaje ubicuo.<br>*TB2*<br>Redacté la evidencia de pruebas del backend y la documentación de los Web Services del Sprint 1, describiendo cada endpoint con su verbo, parámetros y ejemplos de respuesta, de forma que pueda ser usada tanto por desarrolladores frontend como por evaluadores.<br><br>**Duran Diaz, Antonio Rodrigo**<br>*TB1*<br>Elaboré las especificaciones técnicas de los escenarios de calidad (Quality Attribute Scenarios) y el Backlog de Drivers Arquitectónicos, documentando de forma estructurada los requisitos de rendimiento, disponibilidad y escalabilidad, así como las tácticas arquitectónicas seleccionadas para mitigarlos.<br>*TP1*<br>Elaboré y documenté las especificaciones técnicas de persistencia del Capítulo V, diseñando los diagramas entidad-relación en Mermaid para cada Bounded Context y redactando las justificaciones técnicas de los esquemas relacionales, tipos de datos, llaves primarias e integridad referencial requerida por la solución.<br>*TB2*<br>Redacté las secciones 6.4.3 (Applications Mock-ups), 6.4.4 (Applications User Flow Diagrams) y 6.5 (Applications Prototyping), manteniendo la trazabilidad de cada pantalla con los wireframes, los wireflows y las User Stories. También documenté la configuración de despliegue en Render y Supabase y estructuré el Sprint Backlog con sus tareas, estimaciones y estados.<br><br>**Nakasone Gomes, Marco Antonio**<br>*TB1*<br>Redacté la caracterización de la startup, la problemática del sector gastronómico, las declaraciones de problema de Lean UX, supuestos e hipótesis. Documenté los hallazgos en tablas y formatos estandarizados dentro del informe, facilitando la comprensión de los dolores del cliente tanto para perfiles de negocio como de desarrollo.<br>*TP1*<br>Redacté integralmente el Capítulo VI de Solution UX Design, documentando las guías de estilo generales (branding, tipografía, paleta accesible WCAG 2.1 AA y espaciados), la arquitectura de información (sistemas de organización, rotulado, búsqueda, navegación y metadatos SEO/ASO) y la justificación de los wireframes y mock-ups de la Landing Page comercial.<br>*TB2*<br>Redacté la sección de Software Configuration Management (herramientas, GitFlow, versionado semántico, Conventional Commits y guías de estilo) y el guion del Video About-the-Product, cuidando un lenguaje claro para públicos técnicos y de negocio.<br><br>**Teves Samaniego, Joan Fernando**<br>*TB1*<br>Documenté la especificación formal de requerimientos mediante To-Be Scenario Mapping, User Stories bajo el formato Gherkin y los diagramas de secuencia de Domain Storytelling en Mermaid. Garanticé que la documentación escrita fuera rigurosa, no ambigua y completamente trazable con los objetivos del sistema.<br>*TP1*<br>Documenté las especificaciones de diseño UX de las aplicaciones (Platter Admin y Platter AR Viewer), elaborando las tablas de mapeo de pantallas hacia User Stories y la especificación detallada de los 4 diagramas de wireflow (happy path y flujos alternativos), asegurando trazabilidad directa con los requerimientos funcionales del Capítulo III.<br>*TB2*<br>Documenté la evidencia de ejecución del Sprint 1 y las pruebas de Platter Admin, describiendo de forma precisa qué vistas se implementaron, qué comportamiento verifica cada prueba y su trazabilidad con las User Stories.<br>*TF1*<br>Implementé y documenté el cierre técnico del Sprint 2 en el informe: especificación del Sprint Planning 2 y Sprint Backlog 2, evidencia de desarrollo y despliegue final (`v1.0.0`), pruebas automatizadas BDD en Gherkin/Cucumber, documentación de los nuevos endpoints en Swagger UI desplegado y actualización de las convenciones de configuración e internacionalización (`i18n`). <!-- PENDIENTE Persona 2: agregar bloque *TF1* de los demás integrantes y la conclusión grupal TF1 --> | La redacción colaborativa del informe técnico en GitHub bajo estándares de Markdown y conventional commits permitió consolidar un cuerpo documental riguroso, coherente y profesional. Se logró comunicar con claridad el análisis del problema, los modelos formales de dominio y las decisiones de arquitectura de software, empleando notaciones estándar (C4 Model, diagramas UML/secuencia y plantillas Lean UX). El producto escrito evidencia objetividad técnica y una estructura que satisface las exigencias metodológicas del curso y de la práctica profesional de la ingeniería de software.<br><br>En el hito TP1, esta capacidad escrita se fortaleció al integrar especificaciones formales de arquitectura de software a nivel táctico (diagramas de clases y esquemas de base de datos detallados) junto con especificaciones exhaustivas de diseño UX/UI (guías de estilo, metadatos SEO y flujos de pantallas vinculados a historias de usuario). La documentación escrita resultante mantiene uniformidad estilística, rigor técnico y plena trazabilidad metodológica, satisfaciendo los criterios de calidad académica y profesional exigidos por el estándar ABET.<br><br>En el hito TB2, la documentación escrita pasó del diseño a la evidencia: convenciones de gestión de la configuración, backlog del sprint, pruebas automatizadas, contrato de servicios, despliegue reproducible y la documentación de servicios con OpenAPI. El informe permite a un lector técnico reproducir la solución y a un lector de negocio entender su estado real y sus siguientes pasos. |
 
 # Capítulo I: Introducción
 
@@ -2817,9 +2827,10 @@ Esta sección reúne las decisiones y convenciones que mantienen la consistencia
 | Software Development | Flutter SDK 3.44.1 (Dart 3.12) | Desarrollo de Platter Admin para Android, iOS y web. | https://docs.flutter.dev/get-started/install |
 | Software Development | Node.js (LTS) | Ejecución del generador de modelos 3D (`tools/model-generator`) con glTF-Transform y Draco. | https://nodejs.org/en/download |
 | Software Development | Docker Desktop | Entorno local completo (PostgreSQL 16, Redis 7, backend y gateway NGINX) con `docker compose`. | https://www.docker.com/products/docker-desktop |
-| Software Development | Google AI Studio | Obtención de la clave de la API de Gemini para el análisis gastronómico con IA. | https://aistudio.google.com |
-| Software Testing | JUnit 5, Spring MockMvc, AssertJ y H2 | Pruebas unitarias y de integración del backend sin servicios externos. | Incluidos en `backend/pom.xml` |
-| Software Testing | flutter_test y flutter_lints | Pruebas unitarias y de widgets, y análisis estático de la app Flutter. | Incluidos en `admin_app/pubspec.yaml` |
+| Software Development | Google AI Studio | Obtención de la clave de la API de Gemini (`gemini-3.5-flash` con respaldo `gemini-3.1-flash-lite`) para el análisis gastronómico con IA. | https://aistudio.google.com |
+| Software Testing | JUnit 5, Spring MockMvc, AssertJ y H2 | Pruebas unitarias y de integración del backend sin servicios externos (`43` casos/escenarios totales en backend). | Incluidos en `backend/pom.xml` |
+| Software Testing | Cucumber 7.22.1 y JUnit Platform Suite | Automatización de pruebas de aceptación BDD (`.feature` en Gherkin y `PlatterStepDefinitions.java`) ejecutadas con `mvn test`. | Incluidos en `backend/pom.xml` |
+| Software Testing | flutter_test y flutter_lints | 26 pruebas unitarias y de widgets (incluyendo US20, exportación CSV e `i18n`), más análisis estático de `Platter Admin`. | Incluidos en `admin_app/pubspec.yaml` |
 | Software Testing | Chrome DevTools y Lighthouse | Pruebas de rendimiento, accesibilidad y emulación móvil de la Landing Page y el AR Viewer. | https://developer.chrome.com/docs/lighthouse |
 | Software Testing | Postman | Pruebas manuales de los endpoints REST. | https://www.postman.com/downloads |
 | Software Deployment | GitHub Actions | Integración continua (pruebas del backend, análisis y pruebas de Flutter, verificación de sintaxis web) y ping de disponibilidad. | https://github.com/features/actions |
@@ -2839,9 +2850,9 @@ El equipo usa **GitHub** como plataforma de control de versiones dentro de la or
 | Solución completa (monorepo) | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter |
 | Landing Page | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/landing |
 | AR Viewer (WebAR) | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/webar |
-| Platter Admin (Flutter) | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/admin_app |
-| Web Services (Spring Boot) y pruebas | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/backend |
-| Generador de modelos 3D | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/tools/model-generator |
+| Platter Admin (Flutter, Mobile Cross-Platform & Web) | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/admin_app |
+| Web Services (Spring Boot) y pruebas BDD (`.feature`) | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/backend |
+| Generador de modelos 3D (27 platos) | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/tools/model-generator |
 
 **Flujo de trabajo GitFlow**
 
@@ -2850,16 +2861,16 @@ Se aplica el modelo de ramas de Vincent Driessen (*A successful Git branching mo
 | Rama | Origen | Se integra en | Propósito y convención de nombre |
 | :--- | :--- | :--- | :--- |
 | `main` | — | — | Solo versiones liberadas y estables. Cada merge a `main` se etiqueta con su versión (`v0.1.0`, `v1.0.0`). |
-| `develop` | `main` | `release/*` | Rama de integración del equipo. Recibe los Pull Requests de las ramas de funcionalidad. |
-| `feature/*` | `develop` | `develop` | Una rama por User Story o tarea técnica: `feature/<id>-<descripcion-corta>` en minúsculas y con guiones. Ejemplos: `feature/us06-gemini-analysis`, `feature/us11-table-qr`, `feature/tb2-chapter-7`. |
-| `release/*` | `develop` | `main` y `develop` | Preparación de una versión (ajustes finales, número de versión, notas): `release/v<MAJOR>.<MINOR>.<PATCH>`, por ejemplo `release/v0.2.0`. |
-| `hotfix/*` | `main` | `main` y `develop` | Correcciones urgentes sobre producción: `hotfix/v<MAJOR>.<MINOR>.<PATCH>-<descripcion>`, por ejemplo `hotfix/v0.1.1-qr-token`. |
+| `develop` | `main` | `release/*` | Rama de integración del equipo (creada y activa en `platter` desde el Sprint 2). Recibe los Pull Requests de las ramas de funcionalidad. |
+| `feature/*` | `develop` | `develop` | Una rama por User Story o tarea técnica: `feature/<id>-<descripcion-corta>` o `feat/<descripcion>` en minúsculas y con guiones. Ejemplos reales: `feature/t00-6-openapi`, `feat/biblioteca-3d-ampliada`, `fix/gemini-thinking`. |
+| `release/*` | `develop` | `main` y `develop` | Preparación de una versión (ajustes finales, número de versión, notas): `release/v<MAJOR>.<MINOR>.<PATCH>` (por ejemplo la integración `release(v1.0.0)` etiquetada como `v1.0.0`). |
+| `hotfix/*` | `main` | `main` y `develop` | Correcciones urgentes sobre producción: `hotfix/v<MAJOR>.<MINOR>.<PATCH>-<descripcion>`, por ejemplo `hotfix/v1.0.1-gemini-timeout`. |
 
 Toda integración a `develop` o `main` se hace mediante Pull Request revisado por al menos otro integrante y con el workflow de CI en verde.
 
 **Versionado semántico**
 
-Las versiones siguen *Semantic Versioning 2.0.0* (`MAJOR.MINOR.PATCH`): `MAJOR` cambia cuando se rompe el contrato público de la API (`/api/v1` pasaría a `/api/v2`), `MINOR` cuando se agregan funcionalidades compatibles y `PATCH` para correcciones. La versión liberada en el Sprint 1 es **v0.1.0** (MVP); la versión `1.0.0` se reserva para la salida del piloto con restaurantes reales.
+Las versiones siguen *Semantic Versioning 2.0.0* (`MAJOR.MINOR.PATCH`): `MAJOR` cambia cuando se rompe el contrato público de la API (`/api/v1` pasaría a `/api/v2`), `MINOR` cuando se agregan funcionalidades compatibles y `PATCH` para correcciones. La versión liberada en el Sprint 1 fue **v0.1.0** (MVP) y en el Sprint 2 se liberó la etiqueta **`v1.0.0`** (cierre completo de US01–US22, BDD, `i18n`, páginas legales y biblioteca ampliada a 27 modelos 3D, consolidada hasta el commit `eb3c792`).
 
 **Conventional Commits**
 
@@ -2878,22 +2889,26 @@ Los mensajes de commit siguen la especificación *Conventional Commits 1.0.0*: `
 
 ### 7.1.3. Source Code Style Guide & Conventions
 
-Todo el código (clases, métodos, variables, tablas, endpoints y archivos) se nombra en **inglés**. Los textos visibles para el usuario están en español, dentro de las vistas o archivos de mensajes.
+Todo el código (clases, métodos, variables, tablas, endpoints y archivos) se nombra en **inglés**. Conforme al enfoque inclusivo e internacionalización (`i18n`) del proyecto, **el idioma por defecto de la interfaz de usuario, mensajes de API y documentación es inglés (`en_US`)**, con soporte reactivo para español latinoamericano (**`es_419`**) en los productos digitales:
+
+- **Backend (Spring Boot):** `I18nConfig` resuelve el idioma desde el encabezado HTTP `Accept-Language` con `Locale.US` (`en_US`) por defecto y soporte `es-419` / `es`, utilizando `messages.properties` (`en_US`) y `messages_es.properties` (`es_419`) para mensajes de error, etiquetas de alérgenos (`Allergen`) y plantillas PDF de QR (`QrRenderer`).
+- **Platter Admin (Flutter — Mobile Application Cross-Platform):** implementado en Dart/Flutter como aplicación móvil multiplataforma (con compilación web en `platter-admin.onrender.com` para revisión directa), con `LocaleController` (`en_US` por defecto y `es_419`) y diccionario tipado en `admin_app/lib/l10n/app_strings.dart`.
+- **Landing Page y AR Viewer (HTML5/CSS3/JS):** atributos `data-i18n` / `<html lang="en-US">` por defecto y conmutador accesible `EN / ES` persistido en `localStorage`, además de cumplimiento WCAG 2.1 AA y atributos ARIA.
 
 | Lenguaje / artefacto | Guía adoptada | Convenciones aplicadas en Platter |
 | :--- | :--- | :--- |
-| Java 21 (backend) | *Google Java Style Guide* y convenciones de Spring Boot | Clases en `PascalCase`, métodos y variables en `camelCase`, constantes en `UPPER_SNAKE_CASE`. Paquetes por Bounded Context y luego por capa: `pe.platter.<context>.{domain, application, infrastructure, interfaces}` (por ejemplo `pe.platter.catalog.domain.Dish`). Controladores con sufijo `Controller`, recursos de respuesta con sufijo `Resource`, adaptadores externos con sufijo `Adapter` (por ejemplo `GeminiApiClientAdapter`). Inyección por constructor. |
-| SQL / Flyway | Convenciones de Flyway | Migraciones versionadas `V<n>__<descripcion>.sql` (por ejemplo `V1__initial_schema.sql`); tablas y columnas en `snake_case`; el esquema solo cambia mediante migraciones (`ddl-auto: validate`). |
-| API REST | Contrato `docs/api-contract.md` | Prefijo `/api/v1`, recursos en plural (`/dishes`, `/tables`), JSON en `camelCase`, rutas públicas bajo `/public/**`, errores con un único formato `{code, message, details}` y códigos de error en `UPPER_SNAKE_CASE`. |
-| Dart / Flutter | *Effective Dart* y reglas de `flutter_lints` | Archivos en `snake_case.dart`, clases en `PascalCase`, miembros en `lowerCamelCase`. Carpetas por responsabilidad: `api/`, `models/`, `screens/<feature>/`, `state/`, `widgets/`, `utils/`. `flutter analyze` se ejecuta en cada push. |
+| Java 21 (backend) | *Google Java Style Guide* y convenciones de Spring Boot | Clases en `PascalCase`, métodos y variables en `camelCase`, constantes en `UPPER_SNAKE_CASE`. Paquetes por Bounded Context y luego por capa: `pe.platter.<context>.{domain, application, infrastructure, interfaces}` (por ejemplo `pe.platter.catalog.domain.Dish`, `pe.platter.billing.domain.BillingTransaction`). Controladores con sufijo `Controller`, recursos de respuesta con sufijo `Resource`, adaptadores externos con sufijo `Adapter` (por ejemplo `GeminiApiClientAdapter`). Inyección por constructor. |
+| SQL / Flyway | Convenciones de Flyway | Migraciones versionadas `V<n>__<descripcion>.sql` (`V1__initial_schema.sql` y `V2__billing_payments.sql`); tablas y columnas en `snake_case`; el esquema solo cambia mediante migraciones (`ddl-auto: validate`). |
+| API REST | Contrato `docs/api-contract.md` | Prefijo `/api/v1`, recursos en plural (`/dishes`, `/tables`), JSON en `camelCase`, rutas públicas bajo `/public/**`, errores con formato `{code, message, details}`, localización vía `Accept-Language` (`en-US` por defecto) y códigos de error en `UPPER_SNAKE_CASE`. |
+| Dart / Flutter | *Effective Dart* y reglas de `flutter_lints` | Archivos en `snake_case.dart`, clases en `PascalCase`, miembros en `lowerCamelCase`. Carpetas por responsabilidad: `api/`, `l10n/`, `models/`, `screens/<feature>/`, `state/`, `widgets/`, `utils/`. `flutter analyze` se ejecuta en cada push. |
 | JavaScript (Landing y AR Viewer) | *Google JavaScript Style Guide* | ES2020+ sin paso de build, `const`/`let` (nunca `var`), funciones y variables en `camelCase`, constantes globales en `UPPER_SNAKE_CASE` (por ejemplo `MODEL_VIEWER_URL`). La CI valida la sintaxis con `node --check`. |
-| HTML y CSS | *Google HTML/CSS Style Guide* y metodología BEM | HTML semántico (`header`, `nav`, `main`, `section`) con atributos ARIA; clases BEM `bloque__elemento--modificador` (por ejemplo `demo__title`, `section--tinted`); colores y espaciados como variables CSS según los tokens de la sección 6.1. |
-| Gherkin (`.feature`) | *Gherkin Conventions for Readable Specifications* | Un `Feature` por User Story, escenarios en tercera persona y tiempo presente, sin detalles de interfaz, pasos `Given / When / Then` con datos de ejemplo en tablas `Examples`. |
-| Markdown (informe) | Convenciones del curso | Encabezados numerados según la estructura del enunciado, diagramas en Mermaid e imágenes en `assets/` con el prefijo de la sección (por ejemplo `6.4.2-wireflow-wf01.png`). |
+| HTML y CSS | *Google HTML/CSS Style Guide* y metodología BEM | HTML semántico (`header`, `nav`, `main`, `section`) con atributos ARIA y etiquetas `data-i18n`; clases BEM `bloque__elemento--modificador` (por ejemplo `demo__title`, `section--tinted`); colores y espaciados como variables CSS según los tokens de la sección 6.1. |
+| Gherkin (`.feature`) | *Gherkin Conventions for Readable Specifications* | Archivos en `backend/src/test/resources/features/` ejecutados por `PlatterBddSuiteTest` (Cucumber 7.22.1) con pasos reutilizables en `PlatterStepDefinitions.java`, redactados en inglés en tercera persona y formato `Given / When / Then`. |
+| Markdown (informe) | Convenciones del curso | Encabezados numerados según la estructura del enunciado, diagramas en Mermaid e imágenes en `assets/` con el prefijo de la sección (por ejemplo `7.2.2.6-swagger-billing.png`). |
 
 ### 7.1.4. Software Deployment Configuration
 
-Para el Sprint 1 el equipo desplegó la solución en servicios con plan gratuito, lo que permite validar con usuarios reales sin costo. La topología conserva los contenedores del diagrama C4 de la sección 4.3.4; la diferencia es que los servicios gestionados de AWS (ECS Fargate, RDS, ElastiCache, S3 y CloudFront) se reemplazan por equivalentes de Render y Supabase. La migración a AWS queda para la etapa de piloto con carga real.
+Desde el Sprint 1 y consolidado en el Sprint 2 (`v1.0.0`), el equipo desplegó la solución en servicios con plan gratuito (Render y Supabase), conservando la topología de contenedores del diagrama C4 de la sección 4.3.4; los servicios gestionados de AWS (ECS Fargate, RDS, ElastiCache, S3 y CloudFront) se sustituyen por equivalentes en Render y Supabase mientras dura la validación académica. En el Sprint 2 se incorporaron la migración Flyway `V2__billing_payments.sql` (`payment_methods`, `billing_transactions` y `restaurants.logo_url`), el soporte de redirección CDN configurable mediante `ASSETS_CDN_BASE_URL`, la librería ampliada a **27 modelos `.glb`** y la actualización de inferencia a **`gemini-3.5-flash`** (con respaldo `gemini-3.1-flash-lite`, timeout de 15 s y `thinkingLevel: low` para respuestas en 3–5 s).
 
 ```mermaid
 flowchart TD
@@ -2904,28 +2919,28 @@ flowchart TD
     classDef ci fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#92400e;
 
     subgraph Devices ["Dispositivos de usuario"]
-        Diner["<b>Navegador móvil del comensal</b><br>AR Viewer (model-viewer: WebXR / Scene Viewer / Quick Look)"]:::client
-        Owner["<b>Celular o navegador del dueño</b><br>Platter Admin (Flutter Android / iOS / web)"]:::client
-        Visitor["<b>Navegador del visitante</b><br>Landing Page"]:::client
+        Diner["<b>Navegador móvil del comensal</b><br>AR Viewer (model-viewer: WebXR / Scene Viewer / Quick Look · i18n)"]:::client
+        Owner["<b>Celular o navegador del dueño</b><br>Platter Admin (Flutter Android / iOS / web · i18n)"]:::client
+        Visitor["<b>Navegador del visitante</b><br>Landing Page (en_US / es_419 · legal)"]:::client
     end
 
     subgraph GitHub ["GitHub"]
-        Repo["<b>Repositorio platter</b><br>rama main"]:::ci
-        Actions["<b>GitHub Actions</b><br>CI (Maven, Flutter, node --check)<br>Keep alive cada 10 min"]:::ci
+        Repo["<b>Repositorio platter</b><br>rama main (tag v1.0.0)"]:::ci
+        Actions["<b>GitHub Actions</b><br>CI (Maven + Cucumber, Flutter, node --check)<br>Keep alive cada 10 min"]:::ci
     end
 
     subgraph Render ["Render · región Virginia (us-east)"]
         Web["<b>platter-web</b> (Static Site)<br>/ → Landing · /m/{token} → AR Viewer<br>/api/* → rewrite al backend"]:::render
         Admin["<b>platter-admin</b> (Static Site)<br>Flutter web compilado"]:::render
-        Api["<b>platter-api</b> (Web Service · Docker)<br>Spring Boot 4.1 · Java 21 · caché en memoria<br>Biblioteca GLB incluida en la imagen"]:::render
+        Api["<b>platter-api</b> (Web Service · Docker)<br>Spring Boot 4.1 · Java 21 · caché en memoria<br>Biblioteca 27 GLB (o CDN) · OpenAPI 3.1"]:::render
     end
 
     subgraph Supabase ["Supabase · East US (North Virginia)"]
-        Db["<b>PostgreSQL</b><br>Session pooler · Flyway"]:::data
+        Db["<b>PostgreSQL</b><br>Session pooler · Flyway (V1 + V2)"]:::data
         Storage["<b>Storage (S3)</b><br>bucket privado 'photo'"]:::data
     end
 
-    Gemini["<b>Google Gemini API</b><br>gemini-2.5-flash"]:::ext
+    Gemini["<b>Google Gemini API</b><br>gemini-3.5-flash (respaldo 3.1-flash-lite)<br>thinkingLevel: low"]:::ext
 
     Visitor -->|HTTPS| Web
     Diner -->|HTTPS| Web
@@ -2934,7 +2949,7 @@ flowchart TD
     Web -->|HTTPS / REST| Api
     Api -->|JDBC / TLS 5432| Db
     Api -->|S3 API / HTTPS| Storage
-    Api -->|HTTPS · timeout 5 s · Circuit Breaker| Gemini
+    Api -->|HTTPS · timeout 15 s · Circuit Breaker| Gemini
     Repo -->|Auto-deploy por Blueprint render.yaml| Render
     Repo --> Actions
     Actions -->|GET /actuator/health| Api
@@ -2948,16 +2963,17 @@ flowchart TD
 | AR Viewer (carta demo) | Render Static Site `platter-web` | https://platter-web.onrender.com/m/demo |
 | Platter Admin (web) | Render Static Site `platter-admin` | https://platter-admin.onrender.com |
 | Web Services | Render Web Service `platter-api` | https://platter-api.onrender.com/api/v1 |
+| Documentación OpenAPI (Swagger UI) | Springdoc OpenAPI | https://platter-api.onrender.com/swagger-ui/index.html |
 | Health check | Spring Boot Actuator | https://platter-api.onrender.com/actuator/health |
 
 **Pasos de despliegue a partir del repositorio**
 
 1. **Base de datos y almacenamiento (Supabase):** crear el proyecto `platter` en la región East US (North Virginia), copiar la cadena de conexión del *Session pooler* (compatible con Flyway y JPA), crear el bucket privado `photo` y generar las credenciales S3 desde *Storage → S3 Configuration*.
-2. **Infraestructura como código (Render Blueprint):** el archivo `render.yaml` en la raíz del repositorio declara los tres servicios. En Render se elige *New → Blueprint*, se selecciona el repositorio `platter` y se completan las variables secretas: `DATABASE_URL`, `DATABASE_USER`, `DATABASE_PASSWORD`, `S3_ENDPOINT`, `S3_REGION`, `S3_ACCESS_KEY`, `S3_SECRET_KEY` y `GEMINI_API_KEY`. `JWT_SECRET` lo genera Render automáticamente.
-3. **Backend (`platter-api`):** Render construye la imagen con `backend/Dockerfile` (build multietapa con Maven y ejecución en `eclipse-temurin:21-jre-alpine` con usuario sin privilegios y JVM ajustada a 512 MB). Flyway crea el esquema al arrancar y el health check `/actuator/health` confirma que la base de datos responde.
+2. **Infraestructura como código (Render Blueprint):** el archivo `render.yaml` en la raíz del repositorio declara los tres servicios. En Render se elige *New → Blueprint*, se selecciona el repositorio `platter` y se completan las variables secretas: `DATABASE_URL`, `DATABASE_USER`, `DATABASE_PASSWORD`, `S3_ENDPOINT`, `S3_REGION`, `S3_ACCESS_KEY`, `S3_SECRET_KEY` y `GEMINI_API_KEY` (el modelo por defecto configurado es `gemini-3.5-flash`). `JWT_SECRET` lo genera Render automáticamente y `ASSETS_CDN_BASE_URL` permite activar redirección CDN externa para los modelos 3D.
+3. **Backend (`platter-api`):** Render construye la imagen con `backend/Dockerfile` (build multietapa con Maven y ejecución en `eclipse-temurin:21-jre-alpine` con usuario sin privilegios y JVM ajustada a 512 MB). Flyway ejecuta `V1__initial_schema.sql` y `V2__billing_payments.sql` al arrancar y el health check `/actuator/health` confirma que la base de datos responde.
 4. **Landing + AR Viewer (`platter-web`):** sitio estático que copia `landing/` a la raíz y `webar/` a `/m/`. Reglas de rewrite: `/m/*` sirve la SPA del AR Viewer y `/api/*` se reenvía al backend, de modo que la carta consume la API desde el mismo origen.
 5. **Platter Admin web (`platter-admin`):** Render descarga Flutter 3.44.1 y ejecuta `flutter build web --release --dart-define=API_BASE_URL=https://platter-api.onrender.com/api/v1`.
-6. **Despliegue continuo:** cada push a `main` dispara solo el servicio cuyos archivos cambiaron (`buildFilter` por carpeta). El workflow `CI` valida backend, app y web en cada push o Pull Request.
+6. **Despliegue continuo:** cada push a `main` dispara solo el servicio cuyos archivos cambiaron (`buildFilter` por carpeta). El workflow `CI` valida backend (incluyendo Cucumber BDD), app y web en cada push o Pull Request.
 7. **Disponibilidad:** el workflow `Keep alive` hace ping al health check cada 10 minutos entre las 8:00 y las 23:59 (hora de Lima), porque el plan gratuito de Render suspende el backend tras 15 minutos sin tráfico y Supabase pausa proyectos inactivos por una semana.
 8. **App móvil nativa:** para pruebas en dispositivo se compila con `flutter build apk --dart-define=API_BASE_URL=https://platter-api.onrender.com/api/v1`.
 
@@ -3198,9 +3214,7 @@ En el Sprint 1 se definió y publicó el contrato REST v1 de Platter (*Published
 
 La documentación OpenAPI 3.1 se genera automáticamente desde el código con **springdoc-openapi 3.2.0**. Los endpoints se agrupan en 11 etiquetas que siguen los Bounded Contexts (IAM, Restaurant & Plan, Tables & QR, Plans, Dish Catalog, Catalog Reference, Media, 3D Models, Dining (public), Analytics y Leads), con un total de 27 rutas y 32 operaciones. Las operaciones que requieren autenticación declaran el esquema `bearerAuth` (JWT), de modo que en Swagger UI basta con iniciar sesión con `POST /api/v1/auth/login`, pulsar **Authorize** y pegar el token para probar los endpoints del dueño. La prueba de integración `openApiDocumentationIsPublic` verifica que la documentación sea pública y que incluya el esquema de seguridad.
 
-<!-- VERIFICAR: el enlace desplegado funciona después de hacer push de la tarea T00.6 a main (Render redespliega el backend) -->
-
-- **Documentación OpenAPI desplegada (Swagger UI):** https://platter-api.onrender.com/swagger-ui/index.html
+- **Documentación OpenAPI desplegada (Swagger UI):** https://platter-api.onrender.com/swagger-ui/index.html *(integrada a `main` y operativa en producción; ver capturas desplegadas del Sprint 2 en 7.2.2.6)*
 - **Especificación OpenAPI (JSON):** https://platter-api.onrender.com/v3/api-docs
 - **Documentación local:** http://localhost:8080/swagger-ui/index.html
 - **Contrato complementario:** https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/blob/main/docs/api-contract.md
@@ -3237,9 +3251,7 @@ La documentación OpenAPI 3.1 se genera automáticamente desde el código con **
 | Solicitud de piloto | POST | `/api/v1/public/leads` | Body: `restaurantName`, `contactName`, `email`, `phone`, `tables` | 201 `{ message }`. |
 | Analítica | GET | `/api/v1/analytics/summary?days=7` | Query: `days` (7 o 30) | 200 `{ qrScans, dishViews, arLaunches, avgArSeconds, topDishes, topTables }`. |
 
-Las siguientes capturas muestran la interacción con Swagger UI usando la cuenta demo: consulta pública de planes, inicio de sesión, autorización con el JWT y consulta de un endpoint protegido. `POST /dishes/analyze` no se incluye porque en el entorno local no hay clave de Gemini y el endpoint responde 503 `AI_UNAVAILABLE`, el comportamiento esperado del Circuit Breaker.
-
-<!-- VERIFICAR: capturas tomadas en el entorno local (localhost:8099); reemplazarlas por las del entorno desplegado cuando la tarea T00.6 llegue a main -->
+Las siguientes capturas muestran la interacción con Swagger UI en el entorno local (`localhost:8099`) al cierre del Sprint 1; las capturas de Swagger UI operando en producción (`https://platter-api.onrender.com/swagger-ui/index.html`) se documentan en la sección 7.2.2.6 tras la integración a `main`.
 
 ![Swagger UI de Platter API: información general, esquema de autorización y endpoints agrupados por Bounded Context](./assets/7.2.1.6-swagger-overview.png)
 
@@ -3297,6 +3309,297 @@ La implementación se organizó por producto y Bounded Context: backend de catá
 ![Insights → Code frequency del repositorio platter](./assets/7.2.1.8-platter-code-frequency.png)
 
 ![Insights → Network del repositorio platter con main y la rama feature/t00-6-openapi](./assets/7.2.1.8-platter-network.png)
+
+### 7.2.2. Sprint 2
+
+#### 7.2.2.1. Sprint Planning 2
+
+El Sprint 2 tuvo como objetivo cerrar las brechas funcionales, normativas y de calidad identificadas tras el Sprint 1 y llevar la solución a la versión liberada **`v1.0.0`**: incorporar la gestión de suscripción y método de pago (US20), completar las tareas pendientes de Sprint 1 (`T12.2` logo en plantilla QR PDF, `T19.3` exportación CSV, `T22.2` caché/CDN de activos 3D, `T00.6` Swagger en producción y `T04.3` páginas legales/éticas), implementar internacionalización (`en_US` por defecto y `es_419`) y accesibilidad WCAG/ARIA en los productos digitales, automatizar las pruebas de aceptación BDD con Cucumber y ampliar la biblioteca de modelos 3D junto con la mejora del motor Gemini (`gemini-3.5-flash`).
+
+<!-- VERIFICAR: confirmar fecha, hora, lugar y asistentes reales de la reunión de planificación del Sprint 2 -->
+
+| Sprint # | Sprint 2 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-16 |
+| Time | 08:00 PM |
+| Location | Reunión virtual en Microsoft Teams |
+| Prepared By | Teves Samaniego, Joan Fernando |
+| Attendees (to planning meeting) | Nakasone Gomes, Marco Antonio / Teves Samaniego, Joan Fernando <!-- VERIFICAR: confirmar asistentes finales --> |
+| Sprint 1 Review Summary | La primera versión desplegada (`v0.1.0`) validó el flujo completo foto → IA → publicación → QR → AR en Render y Supabase con 21 de 22 User Stories implementadas. Quedaron pendientes para Sprint 2: US20 (pagos/suscripción), exportación CSV (`T19.3`), logo en QR PDF (`T12.2`), soporte CDN para GLB (`T22.2`), fusión de OpenAPI a `main` (`T00.6`), páginas legales completas enlazadas en footers (`T04.3`), `i18n` con inglés por defecto y pruebas BDD en `.feature`. |
+| Sprint 1 Retrospective Summary | Aciertos: despliegue automatizado en Render con `render.yaml`, uso de `MockMvc` + H2 para CI rápida sin dependencias externas y buena aceptación visual del panel y WebAR. Oportunidades de mejora: integrar ramas `feature/*` mediante Pull Requests hacia `develop` antes de cerrar el hito para mantener actualizado el entorno desplegado y reflejar los aportes de todo el equipo en los commits. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | **Nuestro enfoque** está en completar el alcance total del producto (`v1.0.0`) con suscripción y método de pago (US20), exportación CSV, QR PDF con marca, internacionalización (`en_US` por defecto y `es_419`), páginas legales/éticas, pruebas BDD con Cucumber, biblioteca ampliada de modelos 3D e inferencia optimizada con Gemini 3.5 Flash. **Creemos que** esto garantiza una solución lista para validación formal con usuarios reales y evaluación heurística. **Esto se confirmará cuando** la suite CI en GitHub Actions (JUnit + Cucumber BDD + Flutter test + lint JS) pase en verde sobre `main` y todos los servicios desplegados respondan en `platter-web`, `platter-admin` y `platter-api`. |
+| Sprint 2 Velocity | 45 Story Points |
+| Sum of Story Points | 42 Story Points (cierre US20 + tareas pendientes `T00.6`, `T04.3`, `T12.2`, `T19.3`, `T22.2` + `i18n`/a11y + Cucumber BDD + ampliación 3D/Gemini) |
+
+#### 7.2.2.2. Sprint Backlog 2
+
+El tablero del Sprint 2 consolida la finalización de US20 y las tareas técnicas, normativas y de calidad ejecutadas hasta el tag `v1.0.0` y el commit `eb3c792` en `platter`.
+
+<!-- PENDIENTE IMAGEN: capturar el tablero de Jira del Sprint 2 (assets/7.2.2.2-jira-sprint2-board.png) -->
+
+- **URL del tablero:** [https://marcoanakasone-1789856155139.atlassian.net/jira/software/projects/SCRUM/boards/1](https://marcoanakasone-1789856155139.atlassian.net/jira/software/projects/SCRUM/boards/1)
+
+| User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| — | Tarea técnica: documentación | T00.6 | Integrar OpenAPI / Swagger en `main` | Incorporar `springdoc-openapi 3.2.0`, `OpenApiConfig` (`bearerAuth`) e ignorar `CurrentOwner` en la documentación pública desplegada. | 3 | Nakasone Gomes, Marco Antonio | Done |
+| US20 | Gestión de suscripción y pagos | T20.1 | Persistencia y API de facturación | Migración `V2__billing_payments.sql` (`payment_methods`, `billing_transactions`, `restaurants.logo_url`), `BillingService`, `BillingController` y registro de cobro simulado `PAID` en `PUT /restaurant/plan`. | 6 | Teves Samaniego, Joan Fernando | Done |
+| US20 | Gestión de suscripción y pagos | T20.2 | UI de método de pago e historial en Flutter | Actualizar `account_screen.dart` y `billing.dart` para registrar tarjeta enmascarada (`last4`), cambiar plan y listar historial de transacciones. | 5 | Teves Samaniego, Joan Fernando | Done |
+| US12 | Plantilla QR para impresión | T12.2 | Logo / insignia en plantilla PDF de QR | Añadir soporte de `logoUrl` en `Restaurant` y encabezado gráfico en `QrRenderer.java` (logo remoto o monograma corporativo offline-safe). | 3 | Teves Samaniego, Joan Fernando | Done |
+| US19 | Analítica de interacciones AR | T19.3 | Exportación CSV de métricas | Endpoint `GET /api/v1/analytics/export.csv` en `AnalyticsController`/`AnalyticsService` y botón *Export CSV* en `metrics_screen.dart`. | 4 | Teves Samaniego, Joan Fernando | Done |
+| US22 | Despacho y caché de activos 3D | T22.2 | Soporte CDN y biblioteca 3D ampliada | Redirección `302` opcional vía `ASSETS_CDN_BASE_URL`, `HEAD` público en `SecurityConfig` y ampliación de `ModelLibrary` de 10 a **27 modelos `.glb`**. | 6 | Teves Samaniego, Joan Fernando / Nakasone Gomes, Marco Antonio | Done |
+| US04 | Solicitud de piloto y marco ético | T04.3 | Páginas legales/éticas y enlace en footers | Completar `terminos.html` y `privacidad.html` (incluyendo códigos **ACM/IEEE y CIP**) y enlazarlos en Landing, AR Viewer y Platter Admin (`legal_links.dart`). | 3 | Teves Samaniego, Joan Fernando | Done |
+| — | Tarea técnica: inclusión (`i18n` / `a11y`) | T00.10 | Internacionalización `en_US` base y `es_419` | `I18nConfig` (`Accept-Language`) y `messages*.properties` en backend; `AppStrings`/`LocaleController` en Flutter; `I18N` y conmutador `EN/ES` + ARIA en Landing y AR Viewer. | 8 | Teves Samaniego, Joan Fernando | Done |
+| US21 | Inferencia Gemini resiliente | T21.3 | Actualización a `gemini-3.5-flash` y thinking | Migrar modelo por defecto a `gemini-3.5-flash` (respaldo `gemini-3.1-flash-lite`), timeout de `15 s` y `thinkingConfig.thinkingLevel = "low"` (respuesta en 3–5 s). | 4 | Teves Samaniego, Joan Fernando / Nakasone Gomes, Marco Antonio | Done |
+| — | Tarea técnica: pruebas BDD | T00.11 | Automatización BDD con Cucumber | Añadir Cucumber `7.22.1`, `PlatterBddSuiteTest`, `PlatterStepDefinitions` y 3 archivos `.feature` (`billing_subscription`, `analytics_export`, `i18n_and_assets`), más `sprint2_test.dart` en Flutter. | 5 | Teves Samaniego, Joan Fernando | Done |
+| US01 / — | Videos en Landing Page | T01.4 | Incrustar videos YouTube en Landing | Sección `#videos` creada en `landing/index.html`; pendiente asignar `data-youtube-id` finales de *About the Product* y *About the Team* al publicar ambos videos. | 2 | Nakasone Gomes, Marco Antonio | In Progress |
+
+#### 7.2.2.3. Development Evidence for Sprint Review
+
+Durante el Sprint 2 se consolidó el flujo GitFlow (`develop`, ramas `feat/*` / `fix/*` y Pull Requests a `main`) hasta la etiqueta **`v1.0.0`** y el commit **`eb3c792`** en `upc-pre-1ASI0728-2620-9046-Platter/platter`, con participación verificada en los commits de **Joan Fernando Teves Samaniego** y **Marco Antonio Nakasone Gomes**:
+
+- **Backend (`backend/`):** migración `V2__billing_payments.sql`, facturación simulada e historial de transacciones (`BillingService`, `BillingController`), `logo_url` y monograma corporativo en `QrRenderer`, exportación UTF-8 CSV (`AnalyticsController`), soporte CDN (`ASSETS_CDN_BASE_URL`) y `HEAD` público, internacionalización `en_US` por defecto / `es_419` (`I18nConfig`, `messages.properties`), OpenAPI/Swagger en `main`, ampliación a **27 modelos `.glb`** (`ModelLibrary`) y migración a `gemini-3.5-flash` con `thinkingLevel: low`.
+- **Platter Admin (`admin_app/`):** módulo completo de facturación (`billing.dart`, tarjeta enmascarada `last4`, historial de pagos en `account_screen.dart`), descarga/copiado de CSV en `metrics_screen.dart`, diccionario bilingüe (`app_strings.dart`), `LanguageSwitcher` (`EN`/`ES`) y enlaces legales (`legal_links.dart`).
+- **Landing & AR Viewer (`landing/`, `webar/`):** idioma `en_US` por defecto y selector `EN`/`ES` en ambas aplicaciones web, mejoras de accesibilidad ARIA/WCAG, cierre de `terminos.html` y `privacidad.html` con principios ACM/IEEE y CIP enlazados en todos los pies de página, datos de contacto activos y sección `#videos` lista para los embeds de YouTube.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | feature/t00-6-openapi | `f452150` | `fix(api): hide resolved CurrentOwner argument from OpenAPI docs` | Ignora `CurrentOwner` en `SpringDocUtils` para no documentar un parámetro interno resuelto desde el JWT y agrega aserción en `openApiDocumentationIsPublic`. | 15/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | main | `121cd26` | `feat(api): add OpenAPI documentation with Swagger UI` | Incorpora `springdoc-openapi 3.2.0`, `OpenApiConfig` con esquema `bearerAuth`, `@Tag` por Bounded Context y prueba `openApiDocumentationIsPublic`. | 15/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `fece5a0` | `feat(backend): add US20 billing, QR PDF logo, CSV export, GLB CDN cache, i18n and Cucumber BDD` | Agrega migración `V2__billing_payments.sql`, `BillingService`/`BillingController`, logo en `QrRenderer`, `/analytics/export.csv`, `ASSETS_CDN_BASE_URL`, `I18nConfig` (`en_US` default) y suite Cucumber BDD (`features/*.feature`). | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `ba79cb3` | `feat(admin): add US20 payments UI, CSV export, en_US/es_419 i18n and legal links` | Añade gestión de método de pago e historial de cobros en `AccountScreen`, botón `Export CSV` en `MetricsScreen`, `AppStrings`/`LocaleController` (`en_US` por defecto), `legal_links.dart` y `sprint2_test.dart`. | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `c7a8c41` | `feat(web): add legal/ethics pages, en_US/es_419 i18n, WCAG a11y and YouTube embeds` | Completa `terminos.html` y `privacidad.html` con códigos ACM/IEEE y CIP, enlaza ambos en footers de Landing y WebAR, añade `en_US`/`es_419` por defecto en inglés, ARIA/WCAG y sección `#videos`. | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `7e89fdd` | `fix(mobile-web): allow public HEAD on assets and resolve relative API_BASE_URL on web` | Permite peticiones `HEAD` públicas en `/api/v1/assets/**` y `/api/v1/media/**` y resuelve URLs relativas en `admin_app` web. | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `83aed0b` | `fix(ai): upgrade Gemini default model to gemini-3.5-flash with fallback and 15s timeout` | Actualiza `GEMINI_MODEL` por defecto a `gemini-3.5-flash` con respaldo `gemini-3.1-flash-lite` y timeout de `15 s`. | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | main (`v1.0.0`) | `6c99009` | `release(v1.0.0): integrate Sprint 2 (OpenAPI, US20, CSV, i18n, Cucumber BDD, legal/a11y)` | Consolida la liberación `v1.0.0` del Sprint 2 hacia `main` integrando backend, app móvil, web y pruebas BDD. | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | feat/biblioteca-3d-ampliada | `2c36a31` | `feat(assets): expand 3D model library from 10 to 27 dishes` | Agrega 17 modelos `.glb` procedurales a escala real, reordena palabras clave de `ModelLibrary` por especificidad y añade `ModelLibraryTest`. | 30/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | main | `bf37b0b` | `Merge pull request #2 from upc-pre-1ASI0728-2620-9046-Platter/feat/biblioteca-3d-ampliada` | Integra en `main` la biblioteca de 27 platos 3D con CI en verde. | 30/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | fix/gemini-thinking | `b992e53` | `fix(ai): limit Gemini thinking so photo analysis fits the 15s timeout` | Configura `generationConfig.thinkingConfig.thinkingLevel = "low"` para reducir la latencia de `gemini-3.5-flash` de 30–45 s a 3–5 s, y añade prueba unitaria en `GeminiResilienceTest`. | 30/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | main | `eb3c792` | `Merge pull request #3 from upc-pre-1ASI0728-2620-9046-Platter/fix/gemini-thinking` | Integra la corrección de latencia de Gemini en `main` con los 3 jobs de CI en verde. | 30/11/2026 |
+
+#### 7.2.2.4. Testing Suite Evidence for Sprint Review
+
+Al cierre del Sprint 2 (`eb3c792`), el repositorio `platter` ejecuta **69 casos/escenarios automatizados** en cada push y Pull Request mediante GitHub Actions (workflow `CI`, run `#13` en verde en sus tres jobs: `backend`, `admin-app` y `web`):
+
+- **Backend (`backend/src/test/` — 43 casos/escenarios):**
+  - `GeminiResilienceTest` (**4 pruebas unitarias**): traducción del contrato Gemini al dominio, límite `thinkingConfig.thinkingLevel = "low"`, apertura rápida del Circuit Breaker (< 100 ms) y comportamiento sin API key.
+  - `ModelLibraryTest` (**27 casos unitarios / parametrizados**): carga íntegra de los 27 archivos `.glb` en `models.json`, 25 casos `@CsvSource` de resolución por especificidad (evitando colisiones como *chicharrón* vs *chicha*) y respaldo por categoría/genérico.
+  - `PlatterApiIntegrationTest` (**7 pruebas de integración End-to-End** con `MockMvc` + H2 en modo PostgreSQL): seguridad IAM/JWT, mesas/QR/límites por plan, ciclo completo del plato hasta carta pública y alérgenos, aislamiento multitenant, analítica demo, datos de referencia/GLB ETag y documentación OpenAPI pública.
+  - `PlatterBddSuiteTest` + `PlatterStepDefinitions` (**5 escenarios BDD reales en 3 archivos `.feature` con Cucumber `7.22.1`**): automatizan la validación de US20, `T19.3`, `i18n` (`en_US` / `es_419`), caché de activos 3D y OpenAPI.
+- **Platter Admin (`admin_app/test/` — 26 pruebas unitarias y de widgets, verificadas localmente con `flutter test` el 01/12/2026: `All tests passed!`):**
+  - `api_test.dart` (**11 pruebas unitarias**): manejo de errores, JWT, cierre de sesión por 401, 503 de IA, URLs QR/PDF, formatos y validación de imágenes.
+  - `models_test.dart` (**6 pruebas unitarias**): deserialización de modelos del dominio y tolerancia a nulos.
+  - `login_screen_test.dart` (**3 pruebas de widget**): idioma por defecto `en_US`, conmutador a `es_419`, enlaces legales (`Terms of Service` / `Privacy Policy`) y validaciones localizadas.
+  - `dish_form_test.dart` (**2 pruebas de widget**): prellenado de ficha con IA/modelo sugerido y errores `422 DISH_NOT_PUBLISHABLE`.
+  - `sprint2_test.dart` (**4 pruebas unitarias y de widget**): `BillingInfo`, detección de marca de tarjeta (`VISA`, `MASTERCARD`, `AMEX`), pantalla `AccountScreen` (tarjeta enmascarada, historial `PAID`, actualización de tarjeta y enlaces legales) y `MetricsScreen` (botón `Export CSV` conectado a `GET /analytics/export.csv`).
+- **Web (`landing/main.js`, `webar/app.js`):** validación sintáctica automática en CI con `node --check`.
+
+**Archivos `.feature` (Gherkin) de Pruebas de Aceptación BDD (`backend/src/test/resources/features/`)**
+
+Ruta en el repositorio: `https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/tree/main/backend/src/test/resources/features`
+
+1. **`billing_subscription.feature`** *(vinculado a US20 — Gestión de suscripción y pagos simulados)*:
+
+```gherkin
+Feature: US20 Subscription and Simulated Payments
+  As a restaurant owner
+  I want to manage my masked payment method, upgrade my subscription plan, and review billing history
+  So that I can unlock higher table and dish limits safely
+
+  Scenario: Save masked payment method and upgrade plan with billing history
+    Given a newly registered restaurant owner
+    When the owner fetches their billing overview
+    Then the billing plan code is "EMPRENDEDOR"
+    And no payment method is saved yet
+    And the billing transaction history is empty
+    When the owner saves a payment method with holder "Rosa Perez", card "4111 1111 1111 4242", brand "VISA", expMonth 12, expYear 2028
+    Then the saved payment method has brand "VISA" and last4 "4242"
+    And the response does not expose the full card number "4111111111114242"
+    When the owner upgrades to plan "PRO" with holder "Rosa Perez", card "5500 0000 0000 9876", brand "MASTERCARD", expMonth 8, expYear 2029
+    Then the restaurant plan code is "PRO"
+    When the owner fetches their billing overview
+    Then the billing plan code is "PRO"
+    And the billing payment method has brand "MASTERCARD" and last4 "9876"
+    And the billing transaction history has at least 1 "PAID" transaction for plan "PRO" with amount 129.0
+```
+
+2. **`analytics_export.feature`** *(vinculado a US19 / T19.3 — Exportación CSV de analítica)*:
+
+```gherkin
+Feature: T19.3 Analytics CSV Export
+  As a restaurant owner
+  I want to export my restaurant metrics as a CSV file
+  So that I can analyze engagement offline in spreadsheets
+
+  Scenario: Export analytics metrics as UTF-8 CSV attachment
+    Given the demo restaurant has logged QR scan, dish view, and AR launch events
+    When the demo owner exports analytics CSV for 7 days
+    Then the response status is 200
+    And the response content type starts with "text/csv"
+    And the response Content-Disposition header contains "platter-metrics.csv"
+    And the CSV body contains header "section,date,name,qr_scans,dish_views,ar_launches,avg_ar_seconds"
+    And the CSV body contains a "SUMMARY" row and a "DISH" row
+```
+
+3. **`i18n_and_assets.feature`** *(vinculado a `i18n` `en_US`/`es_419`, US22 caché 3D y OpenAPI)*:
+
+```gherkin
+Feature: i18n Localization, 3D Asset Caching, and OpenAPI Documentation
+  As a global Platter API consumer
+  I want localized responses (en_US default and es_419), aggressively cached 3D assets, and public OpenAPI docs
+  So that the platform works cleanly across languages and loads AR assets fast
+
+  Scenario: Allergens and auth errors default to en_US and localize to es_419
+    When an unauthenticated client requests "/api/v1/allergens" with no Accept-Language header
+    Then the response status is 200
+    And allergen "FISH" has label "Fish"
+    When an unauthenticated client requests "/api/v1/allergens" with Accept-Language "es-419"
+    Then the response status is 200
+    And allergen "FISH" has label "Pescado"
+    When an unauthenticated client requests protected "/api/v1/dishes" with no Accept-Language header
+    Then the response status is 401
+    And the error message is "Your session is invalid or has expired"
+    When an unauthenticated client requests protected "/api/v1/dishes" with Accept-Language "es-419"
+    Then the response status is 401
+    And the error message is "Tu sesión no es válida o expiró"
+
+  Scenario: 3D GLB assets return immutable cache headers and support ETag conditional requests
+    When a client requests the first 3D model GLB asset
+    Then the response status is 200
+    And the response header "Cache-Control" is "public, max-age=31536000, immutable"
+    And the response header "ETag" is present
+    When the client re-requests the same GLB asset with If-None-Match set to the ETag
+    Then the response status is 304
+
+  Scenario: OpenAPI specification is publicly accessible and documents Sprint 2 endpoints
+    When a client requests OpenAPI docs at "/v3/api-docs"
+    Then the response status is 200
+    And the OpenAPI document lists path "/api/v1/restaurant/billing"
+    And the OpenAPI document lists path "/api/v1/restaurant/billing/payment-method"
+    And the OpenAPI document lists path "/api/v1/analytics/export.csv"
+```
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `fece5a0` | `feat(backend): add US20 billing, QR PDF logo, CSV export, GLB CDN cache, i18n and Cucumber BDD` | Agrega `PlatterBddSuiteTest`, `CucumberSpringConfiguration`, `PlatterStepDefinitions` y los 3 archivos `.feature` en `backend/src/test/resources/features/`. | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `ba79cb3` | `feat(admin): add US20 payments UI, CSV export, en_US/es_419 i18n and legal links` | Incorpora `sprint2_test.dart` (4 pruebas) y actualiza `login_screen_test.dart` para validar idioma por defecto `en_US`, cambio a `es_419` y enlaces legales. | 29/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | feat/biblioteca-3d-ampliada | `2c36a31` | `feat(assets): expand 3D model library from 10 to 27 dishes` | Añade `ModelLibraryTest` (27 casos validando todos los GLB y resolución por especificidad de nombre/categoría). | 30/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | fix/gemini-thinking | `b992e53` | `fix(ai): limit Gemini thinking so photo analysis fits the 15s timeout` | Agrega la prueba unitaria `limitsThinkingSoTheModelAnswersWithinTheTimeout` en `GeminiResilienceTest`. | 30/11/2026 |
+
+#### 7.2.2.5. Execution Evidence for Sprint Review
+
+Las capturas siguientes corresponden a la versión final `v1.0.0` (`eb3c792`) desplegada en producción en Render el 01/12/2026, evidenciando el idioma inglés por defecto (`en_US`), el selector bilingüe `EN / ES`, la sección de videos, los enlaces y páginas legales/éticas (`Terms of Service`, `Privacy Policy` con códigos ACM/IEEE y CIP), la biblioteca ampliada de platos 3D, los QR generados por mesa, la exportación CSV en métricas y el módulo completo de método de pago e historial de facturación (US20).
+
+| Producto | Vistas verificadas en producción (Sprint 2 / `v1.0.0`) | URL |
+| :--- | :--- | :--- |
+| Landing Page | Hero `en_US` + selector `EN/ES`, demo 3D interactiva, sección `#videos`, contacto y footer con enlaces legales | https://platter-web.onrender.com |
+| Legal / Ética | `terminos.html` (incluyendo compromiso ético ACM/IEEE y CIP) y `privacidad.html` | https://platter-web.onrender.com/terminos.html |
+| AR Viewer | Carta demo `en_US` + selector `EN/ES`, tarjetas con fotos reales, filtros de alérgenos y detalle 3D (`390 × 844`) | https://platter-web.onrender.com/m/demo |
+| Platter Admin | Login `en_US` + `EN/ES` + enlaces legales, Home, Menu, Tables & QR, Metrics con botón `Export CSV` y Account (US20) | https://platter-admin.onrender.com |
+
+**Landing Page y Páginas Legales** (https://platter-web.onrender.com)
+
+![Landing Page en inglés por defecto con selector EN/ES y visor 3D interactivo](./assets/7.2.2.5-landing-en.png)
+
+![Landing Page: sección Videos preparada para About the Product y About the Team](./assets/7.2.2.5-landing-videos.png)
+
+![Landing Page: footer con contacto WhatsApp/correo y enlaces a Terms of Service y Privacy Policy](./assets/7.2.2.5-landing-footer.png)
+
+![Términos y condiciones: sección 14 de compromiso ético bajo ACM/IEEE y CIP](./assets/7.2.2.5-landing-terminos.png)
+
+**AR Viewer** (https://platter-web.onrender.com/m/demo)
+
+<p align="center">
+  <img src="./assets/7.2.2.5-ar-viewer-en.png" alt="AR Viewer en inglés por defecto (en_US) con selector EN/ES y fotos de platos" width="300">
+  <img src="./assets/7.2.2.5-ar-viewer-dish.png" alt="Detalle del plato en AR Viewer con modelo 3D a escala real y alérgenos" width="300">
+</p>
+
+*AR Viewer desplegado en producción (`390 × 844`): interfaz en inglés por defecto (`en_US`), conmutador `EN / ES`, fotos reales de platos y ficha 3D interactiva.*
+
+**Platter Admin** (https://platter-admin.onrender.com)
+
+![Platter Admin: pantalla de acceso en inglés por defecto con selector EN/ES y enlaces legales](./assets/7.2.2.5-admin-login-en.png)
+
+![Platter Admin: Home en inglés con métricas y estado de la carta demo](./assets/7.2.2.5-admin-home-en.png)
+
+![Platter Admin: gestión de carta con platos publicados y disponibilidad](./assets/7.2.2.5-admin-menu-en.png)
+
+![Platter Admin: mesas y códigos QR generados por el backend desplegado](./assets/7.2.2.5-admin-tables-en.png)
+
+![Platter Admin: pantalla Metrics con el botón Export CSV (T19.3)](./assets/7.2.2.5-admin-metrics-csv.png)
+
+![Platter Admin: Account con método de pago y barra de uso del plan](./assets/7.2.2.5-admin-billing.png)
+
+![Platter Admin: Account con planes disponibles, Billing history (US20) y enlaces legales](./assets/7.2.2.5-admin-billing-plans.png)
+
+<!-- PENDIENTE Persona 2: agregar enlace al video Product Navigation (Sprint 2) subido a Microsoft Stream -->
+
+#### 7.2.2.6. Services Documentation Evidence for Sprint Review
+
+Con la integración de OpenAPI a `main` y la incorporación de los endpoints de Sprint 2, la documentación generada automáticamente con **springdoc-openapi 3.2.0** quedó publicada y verificada en producción con **30 rutas, 35 operaciones y 12 etiquetas** de Bounded Context (`Billing`, `Catalog Reference`, `IAM`, `Dish Catalog`, `Tables & QR`, `Leads`, `3D Models`, `Media`, `Plans`, `Dining (public)`, `Restaurant & Plan`, `Analytics`).
+
+- **Documentación OpenAPI desplegada (Swagger UI):** https://platter-api.onrender.com/swagger-ui/index.html
+- **Especificación OpenAPI (JSON):** https://platter-api.onrender.com/v3/api-docs
+- **Contrato complementario:** https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/blob/main/docs/api-contract.md
+
+**Endpoints incorporados o actualizados en el Sprint 2**
+
+| Endpoint | Verbo | Sintaxis de llamada | Parámetros / Headers | Respuesta (ejemplo y explicación) |
+| :--- | :---: | :--- | :--- | :--- |
+| Resumen de facturación (US20) | GET | `/api/v1/restaurant/billing` | Header JWT `bearerAuth` | `200` `{ planCode: "CRECIMIENTO", planName: "Crecimiento", monthlyPricePen: 89, paymentMethod: { brand, last4, holderName, expMonth, expYear } | null, transactions: [...] }`. |
+| Guardar método de pago (US20) | PUT | `/api/v1/restaurant/billing/payment-method` | Header JWT; Body: `holderName`, `cardNumber`, `brand?`, `expMonth`, `expYear` | `200` `PaymentMethod` enmascarado (solo almacena y retorna `last4`, nunca el PAN completo). |
+| Cambio de plan con cobro (US20) | PUT | `/api/v1/restaurant/plan` | Header JWT; Body: `planCode`, datos opcionales de tarjeta | `200` `Restaurant`; si el plan es de pago (`> 0`), registra automáticamente una transacción `PAID` en `billing_transactions`. |
+| Actualizar restaurante (`T12.2`) | PUT | `/api/v1/restaurant` | Header JWT; Body: `name`, `address?`, `logoUrl?` | `200` `Restaurant`; guarda la URL opcional del logo usada en la plantilla QR PDF. |
+| Exportar analítica CSV (`T19.3`) | GET | `/api/v1/analytics/export.csv?days=7` | Header JWT; query `days` (`1..90`, defecto `7`) | `200` `text/csv; charset=UTF-8`, `Content-Disposition: attachment; filename="platter-metrics.csv"` con secciones `SUMMARY`, `DAILY`, `DISH` y `TABLE`. |
+| Plantilla QR localizada (`T12.2` / `i18n`) | GET | `/api/v1/tables/qr-sheet.pdf?ids=…` | Header `Accept-Language` (`en-US` defecto, `es-419`), `ids?`, `access_token?` | `200` `application/pdf` con logo o monograma del restaurante e instrucciones en el idioma solicitado. |
+| Activo GLB con CDN (`T22.2`) | GET / HEAD | `/api/v1/assets/models/{id}.glb` | Header `If-None-Match` | `200` `model/gltf-binary` con `ETag` y `Cache-Control: public, max-age=31536000, immutable`, `304` si no cambió, o `302` al CDN si `ASSETS_CDN_BASE_URL` está activo. |
+| Alérgenos y errores (`i18n`) | GET / * | `/api/v1/allergens` (y cualquier error HTTP) | Header `Accept-Language` (`en-US` defecto, `es-419`) | `200` etiquetas traducidas (`Fish` por defecto / `Pescado` en `es-419`) y errores `{ code, message, details }` localizados. |
+
+**Capturas de Swagger UI en el entorno desplegado (`https://platter-api.onrender.com/swagger-ui/index.html`)**
+
+![Swagger UI desplegado en Render: vista general de Platter API con los 12 grupos y servidor en producción](./assets/7.2.2.6-swagger-overview.png)
+
+![Swagger UI desplegado: ejecución autorizada de GET /api/v1/restaurant/billing con respuesta 200](./assets/7.2.2.6-swagger-billing.png)
+
+![Swagger UI desplegado: ejecución autorizada de GET /api/v1/analytics/export.csv con respuesta 200 y descarga CSV](./assets/7.2.2.6-swagger-export-csv.png)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | main | `121cd26` | `feat(api): add OpenAPI documentation with Swagger UI` | Publica `/swagger-ui/index.html` y `/v3/api-docs` agrupados por Bounded Context con `bearerAuth`. | 15/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | feature/t00-6-openapi | `f452150` | `fix(api): hide resolved CurrentOwner argument from OpenAPI docs` | Oculta el parámetro interno `CurrentOwner` en Swagger UI. | 15/11/2026 |
+| upc-pre-1ASI0728-2620-9046-Platter/platter | develop | `fece5a0` | `feat(backend): add US20 billing, QR PDF logo, CSV export, GLB CDN cache, i18n and Cucumber BDD` | Documenta los nuevos endpoints `Billing`, `Analytics export.csv` y actualización de `docs/api-contract.md`. | 29/11/2026 |
+
+#### 7.2.2.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 2 se completó el despliegue de la versión final **`v1.0.0`** (`eb3c792`) sobre Render y Supabase, incorporando:
+
+1. **Migración de base de datos en Supabase (`V2__billing_payments.sql`):** creación automática vía Flyway de las tablas `payment_methods` y `billing_transactions`, así como la columna `logo_url` en `restaurants`.
+2. **Actualización de servicios en Render (`render.yaml`):**
+   - `platter-api` actualizado con `GEMINI_MODEL=gemini-3.5-flash` (respaldo `gemini-3.1-flash-lite`, `thinkingLevel: low` y timeout de `15 s`), los **27 modelos `.glb`** empaquetados y OpenAPI activo en producción (`/v3/api-docs` responde HTTP `200`, 30 rutas y 35 operaciones).
+   - `platter-web` actualizado con `en_US` por defecto, `es_419`, accesibilidad WCAG/ARIA, `terminos.html` y `privacidad.html`.
+   - `platter-admin` recompilado en Flutter 3.44.1 con soporte web para US20, exportación CSV, enlaces legales e `i18n`.
+3. **Verificación continua:** el workflow `CI` en GitHub Actions pasó en verde sobre `eb3c792` (`backend`, `admin-app` y `web`), `Keep alive` mantiene activos los servicios y el endpoint `/actuator/health` responde `{"groups":["liveness","readiness"],"status":"UP"}` (verificado el 01/12/2026).
+
+![GitHub Actions de platter: ejecuciones en verde de CI (eb3c792, bf37b0b, 6c99009) y Keep alive](./assets/7.2.2.7-github-actions.png)
+
+![Health check en producción de https://platter-api.onrender.com/actuator/health con estado UP](./assets/7.2.2.7-health-check.png)
+
+<!-- PENDIENTE IMAGEN: capturas autenticadas del panel de Render (deploys v1.0.0/eb3c792) y Supabase Table Editor con payment_methods y billing_transactions -->
+
+#### 7.2.2.8. Team Collaboration Insights during Sprint
+
+En el Sprint 2 el trabajo se ejecutó mediante ramas `develop`, `feat/biblioteca-3d-ampliada` y `fix/gemini-thinking` integradas por Pull Requests hacia `main`, registrando participación activa en código en la rama `main` de **Marco Antonio Nakasone Gomes** (`16` commits totales en `main`: `14` commits directos visibles como `marquinho04` en Contributors + `2` merges de PR) y **Joan Fernando Teves Samaniego** (`6` commits en `main` / `5` aportes directos visibles como `Joan3210` en Contributors: backend `fece5a0`, Flutter `ba79cb3`, web `c7a8c41`, correcciones `7e89fdd` / `83aed0b` y liberación `6c99009`, además de coautoría registrada en Insights).
+
+![Historial de commits en main del repositorio platter mostrando aportes de Sprint 2](./assets/7.2.2.8-platter-commits.png)
+
+![Insights → Contributors del repositorio platter con marquinho04 y Joan3210](./assets/7.2.2.8-platter-contributors.png)
+
+![Insights → Code frequency del repositorio platter](./assets/7.2.2.8-platter-code-frequency.png)
+
+![Insights → Network del repositorio platter con develop, feat/biblioteca-3d-ampliada, fix/gemini-thinking y main](./assets/7.2.2.8-platter-network.png)
+
+<!-- PENDIENTE Persona 2: completar comentario final de colaboración del Sprint 2 en el equipo -->
 
 ## 7.4. Video About-the-Product
 
