@@ -18,7 +18,7 @@ NRC: 9046
 <br><br>
 Docente: Rojas Malasquez, Royer Edelwer
 <br><br>
-<strong>Informe de Trabajo Final</strong>  
+<strong>Informe de Trabajo Final</strong>  a
 <br><br>
 Producto: Platter
 <br><br>
@@ -3788,6 +3788,8 @@ El video About-the-Product está dirigido a dos públicos: los visitantes de la 
 6. **Primera versión desplegada y verificable (Hito TB2):**
    El Sprint 1 demostró que la arquitectura diseñada es implementable: los cuatro productos digitales (Landing Page, AR Viewer, Platter Admin y Web Services) están desplegados y el flujo completo foto → IA → publicación → QR → AR funciona de extremo a extremo. Se implementaron 21 de las 22 User Stories (78 de 83 Story Points) y las decisiones clave del diseño quedaron respaldadas por 32 pruebas automatizadas, entre ellas la degradación controlada ante fallas de la IA (Circuit Breaker con respuesta 503 y carga manual) y el aislamiento de datos entre restaurantes. Desplegar en servicios con plan gratuito (Render y Supabase) permitió validar con usuarios reales sin costo, a cambio de limitaciones de disponibilidad que deberán resolverse antes del piloto.
 
+7. **Consolidación integral del producto y validación en producción (TF):** Con el cierre del Sprint 2 se completó el 100 % del alcance planificado del proyecto (**22 de 22 User Stories**), alcanzando una cobertura de **69 pruebas automatizadas** (incluyendo escenarios funcionales con **Cucumber BDD**), una biblioteca de **27 modelos 3D** integrados en el personalizador visual y soporte completo de internacionalización (**i18n** en español e inglés). Asimismo, la plataforma operó de manera estable en un entorno productivo accesible mediante **GitHub Pages**, **Render** y **Supabase**, integrando generación asistida por IA sobre `gemini-3.5-flash` (con respaldo `gemini-3.1-flash-lite`) y validando su propuesta de valor mediante **10 entrevistas con usuarios finales** y una **evaluación heurística** formal que confirmó una alta usabilidad general junto con oportunidades acotadas de refinamiento (`HE-01` a `HE-06`).
+
 # Recomendaciones
 
 1. **Gestión y control de calidad del pipeline de modelos 3D:**
@@ -3810,6 +3812,8 @@ El video About-the-Product está dirigido a dos públicos: los visitantes de la 
 
 7. **Cierre de brechas del Sprint 1 en el Sprint 2:**
    Se recomienda priorizar en el Sprint 2 la pasarela de pagos (US20), la automatización de las pruebas de aceptación con Cucumber, la internacionalización (i18n) de la Landing y del AR Viewer, la renovación de la sesión del dueño y la migración del backend a un plan sin suspensión por inactividad.
+
+8. **Resolución de hallazgos de usabilidad y escalamiento productivo post-académico (TF):** A partir de los resultados obtenidos en las pruebas de validación y la evaluación heurística del producto final, se recomienda priorizar en una siguiente iteración la corrección de los hallazgos identificados (`HE-01` a `HE-06`), optimizar los tiempos de respuesta inicial migrando desde instancias gratuitas con suspensión por inactividad hacia servicios de cómputo continuo, e integrar una pasarela de pagos real con certificación PCI-DSS junto con analítica avanzada de conversión para acompañar el crecimiento comercial de Platter.
 
 # Bibliografía
 
