@@ -3595,6 +3595,146 @@ En el Sprint 2 el trabajo se ejecutó mediante ramas `develop`, `feat/biblioteca
 
 <!-- PENDIENTE Persona 2: completar comentario final de colaboración del Sprint 2 en el equipo -->
 
+### 7.3. Validation Interviews
+
+#### 7.3.1. Diseño de entrevistas de validación
+
+Con el propósito de verificar el grado de aceptación, claridad operativa y utilidad percibida del ecosistema **Platter** desplegado en producción (Landing Page comercial, aplicación administrativa **Platter Admin** y visor **WebAR** sin instalación), se diseñó un protocolo de entrevistas de validación estructuradas mediante sesiones remotas moderadas con demostración guiada y ejecución de tareas reales en el entorno desplegado.
+
+* **Objetivo general:** Validar si los dueños y administradores de restaurantes comprenden la propuesta de valor del menú 3D con asistencia de inteligencia artificial y logran completar los flujos operativos principales sin fricción, así como evaluar si los comensales perciben valor diferencial frente a una carta digital convencional al interactuar con platos en realidad aumentada desde el navegador móvil.
+* **Criterios de selección de participantes:**
+  * **Segmento 1 — Dueños y administradores de restaurantes (5 participantes):** Propietarios, socios o administradores de restaurantes gastronómicos o casuales en Lima Metropolitana (Miraflores, San Isidro, Barranco, Surco y Pueblo Libre) con carta activa mayor a 15 platos y uso previo de carta QR o física.
+  * **Segmento 2 — Comensales habituales de restaurantes (5 participantes):** Usuarios mayores de 18 años residentes en Lima Metropolitana que acuden al menos dos veces por semana a restaurantes y utilizan dispositivos móviles Android o iOS para escanear códigos QR.
+
+**Tareas evaluadas durante la sesión:**
+
+* **Para dueños y administradores (Platter Admin y Landing Page):**
+  1. Identificar la propuesta de valor y comparar los planes disponibles en el Landing Page comercial.
+  2. Iniciar sesión en **Platter Admin** y registrar un nuevo plato utilizando el análisis asistido por IA para sugerir descripción, alérgenos y modelo 3D.
+  3. Generar y descargar la hoja de códigos QR en formato PDF para las mesas del local.
+  4. Consultar el panel de métricas de interacción y exportar el reporte en formato CSV.
+* **Para comensales (Platter WebAR Viewer):**
+  1. Acceder a la carta digital mediante el enlace o código QR de mesa y filtrar platos según alergias o preferencias alimentarias.
+  2. Abrir el detalle de un plato y manipular su visualización 3D interactiva o proyectarlo sobre la mesa mediante realidad aumentada.
+
+#### 7.3.2. Registro de entrevistas de validación
+
+A continuación se presenta el registro consolidado de las **10 entrevistas de validación** realizadas (5 por cada segmento objetivo).
+
+##### Segmento 1: Dueños y administradores de restaurantes
+
+| # | Participante | Distrito | Perfil / Establecimiento | Resumen de hallazgos y validación |
+| :--- | :--- | :--- | :--- | :--- |
+| **V-01** | **Carlos Mendoza Vidal** | Miraflores | Socio fundador de restaurante de cocina criolla contemporánea (45 mesas) | Logró registrar un plato con foto en menos de un minuto; valoró que la IA detectara automáticamente alérgenos como gluten y lácteos. Indicó que le gustaría poder personalizar el color de acento de la ficha QR antes de imprimirla. |
+| **V-02** | **Valeria Ramos Benavides** | San Isidro | Administradora general de bistró ejecutivo (30 mesas) | Consideró muy clara la diferenciación entre los planes *Starter*, *Pro* y *Enterprise* en el Landing Page. Destacó la exportación de métricas en CSV para cruzar qué platos son más vistos en 3D versus los más vendidos en caja. |
+| **V-03** | **Jorge Luis Paredes Huamán** | Barranco | Propietario de cevichería y barra marina (28 mesas) | Completó la creación de mesas y descarga del PDF con códigos QR sin asistencia. Comentó que al cambiar el idioma de la interfaz a inglés, algunos términos técnicos de métricas requieren tooltips más explicativos para el personal de piso. |
+| **V-04** | **Mariana Salazar Thorne** | Santiago de Surco | Gerente de operaciones de cadena de hamburguesas artesanales (2 locales) | Validó positivamente el flujo de gestión de suscripción y facturación simulada dentro de la pestaña *Cuenta*. Sugirió incorporar carga masiva de platos vía hoja de cálculo para locales que superen los 60 ítems. |
+| **V-05** | **Héctor Quiroz Zambrano** | Pueblo Libre | Dueño de trattoria y pizzería familiar (22 mesas) | Resaltó que no necesitar contratar a un diseñador 3D externo gracias a la biblioteca de modelos `.glb` predefinidos elimina la principal barrera de entrada. Pidió un indicador visual más visible cuando el análisis de IA tarda más de 3 segundos. |
+
+##### Segmento 2: Comensales
+
+| # | Participante | Distrito | Perfil / Frecuencia | Resumen de hallazgos y validación |
+| :--- | :--- | :--- | :--- | :--- |
+| **V-06** | **Sofía Delgado Alarcón** | Miraflores | Diseñadora UX, 26 años (come fuera 4 veces/semana) | Navegó por el visor WebAR desde Safari en iOS sin descargar aplicaciones. Afirmó que ver el tamaño real del plato sobre la mesa reduce la incertidumbre al pedir entradas para compartir. |
+| **V-07** | **Diego Fernando Torres** | San Borja | Ingeniero industrial, 29 años (come fuera 3 veces/semana) | Utilizó el filtro de alérgenos (mariscos y frutos secos) y confirmó que la actualización de la carta es inmediata. Notó que el botón *Ver en tu mesa (AR)* debería mostrar un aviso previo en dispositivos de escritorio donde solo aplica vista 3D orbital. |
+| **V-08** | **Camila Ríos Montalvo** | Magdalena del Mar | Estudiante universitaria, 22 años (come fuera 3 veces/semana) | Calificó la interfaz como rápida, limpia y atractiva. Señaló que el selector de idioma (`EN` / `ES`) es fácil de ubicar, aunque preferiría que detecte automáticamente el idioma del navegador al abrir el QR. |
+| **V-09** | **Andrés Villalobos Cruz** | Jesús María | Analista financiero, 34 años (come fuera 5 veces/semana) | Valoró la fluidez de rotación y zoom del modelo 3D incluso con conexión de datos móviles 4G. Sugirió incluir etiquetas de tiempo estimado de preparación junto al precio en la tarjeta del plato. |
+| **V-10** | **Lucía Espinoza Navarro** | La Molina | Arquitecta, 31 años (come fuera 2 veces/semana) | Destacó la claridad del contraste visual y las insignias de alérgenos. Comentó que al cerrar el modo cámara AR en Android, le resultó útil volver directamente a la ficha del plato sin perder la posición del desplazamiento en la carta. |
+
+#### 7.3.3. Evaluación según heurísticas
+
+##### Información general de la evaluación
+
+* **Producto evaluado:** Ecosistema **Platter** v1.0.0 (Landing Page comercial, aplicación administrativa **Platter Admin** y visor **Platter WebAR**).
+* **Equipo evaluador:** Equipo de Desarrollo Platter (Ingeniería de Software — UPC).
+* **Fecha de evaluación:** 28 de noviembre de 2026.
+* **Metodología:** Inspección heurística basada en los 10 principios de usabilidad de Jakob Nielsen, criterios de diseño inclusivo (WCAG 2.1 AA) y arquitectura de información, complementada con los hallazgos observados durante las sesiones de validación.
+
+**Tareas evaluadas:**
+
+1. Exploración de propuesta de valor, comparación de planes y acceso a demos desde el Landing Page.
+2. Registro de un nuevo plato con inferencia asistida por IA y selección de modelo 3D en **Platter Admin**.
+3. Administración de mesas, generación/descarga de PDF con códigos QR y exportación de métricas en CSV.
+4. Gestión de plan de suscripción y método de pago en la vista de cuenta administrativa.
+5. Consulta de carta pública, filtrado por alérgenos y visualización 3D/WebAR del plato por parte del comensal.
+
+**Tareas no evaluadas:**
+
+* Procesamiento de cobros reales con pasarela bancaria productiva (el sistema opera con registro de método de pago y facturación simulada controlada).
+* Escaneo fotogramétrico personalizado de nuevos modelos `.glb` desde dispositivo móvil (funcionalidad proyectada en el *Roadmap* posterior a la biblioteca base de 27 modelos).
+
+**Escala de severidad utilizada:**
+
+| Nivel | Categoría | Descripción |
+| :---: | :--- | :--- |
+| **0** | Sin problema | No se considera un problema de usabilidad. |
+| **1** | Problema cosmético | No afecta la finalización de la tarea; debe corregirse solo si se dispone de tiempo adicional. |
+| **2** | Problema menor | Genera una leve fricción o duda puntual en el usuario, pero puede superarla sin ayuda. |
+| **3** | Problema mayor | Dificulta significativamente la comprensión o eficiencia de la tarea; requiere corrección prioritaria. |
+| **4** | Catástrofe de usabilidad | Impide completar la tarea o provoca pérdida de información; debe resolverse antes del despliegue. |
+
+##### Tabla resumen de hallazgos heurísticos
+
+| ID | Módulo | Categoría | Heurística incumplida | Descripción breve del problema | Severidad |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **HE-01** | Platter WebAR | Usability | H1: Visibilidad del estado del sistema | El botón *Ver en tu mesa (AR)* no advierte previamente cuando se accede desde un navegador de escritorio sin soporte WebXR/ARCore/ARKit. | **2** |
+| **HE-02** | Platter Admin | Usability | H1: Visibilidad del estado del sistema | Durante el análisis gastronómico con IA de una fotografía pesada, el indicador de carga carece de mensaje de progreso por etapas. | **2** |
+| **HE-03** | Platter Admin | Information Architecture | H10: Ayuda y documentación | Las métricas *Tasa de apertura 3D* y *Eventos de interacción* no incluyen tooltips descriptivos sobre cómo se calculan. | **2** |
+| **HE-04** | Platter WebAR | Inclusive Design | H2: Coincidencia entre el sistema y el mundo real | La selección de idioma (`EN` / `ES`) requiere cambio manual inicial en lugar de priorizar automáticamente la preferencia del navegador del comensal. | **1** |
+| **HE-05** | Landing Page | Usability | H4: Consistencia y estándares | Los enlaces de contacto directo en el pie de página requieren retroalimentación visual inmediata (confirmación de copiado o apertura) en navegadores sin cliente de correo configurado. | **1** |
+| **HE-06** | Platter Admin | Information Architecture | H6: Reconocer antes que recordar | En la pantalla de generación de PDF de códigos QR no se muestra una vista previa en miniatura del diseño de la hoja antes de descargar el archivo. | **2** |
+
+##### Detalle de problemas identificados y recomendaciones
+
+* **HE-01 — Ausencia de aviso preventivo sobre disponibilidad de cámara AR en escritorio**
+  * **Módulo:** Platter WebAR (`webar/index.html` — Ficha de detalle del plato).
+  * **Categoría y Heurística:** *Usability* — Visibilidad del estado del sistema (Severidad: **2 — Problema menor**).
+  * **Descripción:** Cuando un comensal o evaluador abre la ficha de un plato desde una computadora de escritorio y pulsa el botón de realidad aumentada sobre mesa, el visor mantiene la vista orbital 3D sin explicar explícitamente que la proyección con cámara requiere un teléfono móvil compatible.
+  * **Evidencia:**
+    ![Evidencia HE-01](assets/7.2.2.5-ar-viewer-dish.png)
+  * **Recomendación:** Mostrar una etiqueta informativa debajo del botón cuando se detecte un entorno *desktop* indicando *"Vista 3D interactiva activa; escanea el QR desde tu móvil para proyectar en tu mesa"*.
+
+* **HE-02 — Retroalimentación genérica durante la inferencia gastronómica con IA**
+  * **Módulo:** Platter Admin (`admin_app` — Formulario de nuevo plato).
+  * **Categoría y Heurística:** *Usability* — Visibilidad del estado del sistema (Severidad: **2 — Problema menor**).
+  * **Descripción:** Al subir una fotografía para que el servicio respaldado por Gemini sugiera descripción, ingredientes y alérgenos, el botón muestra únicamente un indicador circular genérico; si la respuesta toma entre 3 y 5 segundos, el administrador duda si la solicitud sigue en curso.
+  * **Evidencia:**
+    ![Evidencia HE-02](assets/7.2.1.5-admin-nuevo-plato.png)
+  * **Recomendación:** Incorporar mensajes de estado secuenciales (*"Subiendo imagen..."*, *"Identificando ingredientes y alérgenos..."*) junto al indicador de progreso.
+
+* **HE-03 — Falta de definiciones contextuales (tooltips) en indicadores de analítica**
+  * **Módulo:** Platter Admin (`admin_app` — Panel de Métricas).
+  * **Categoría y Heurística:** *Information Architecture* — Ayuda y documentación (Severidad: **2 — Problema menor**).
+  * **Descripción:** Los indicadores numéricos del tablero de métricas y las columnas del archivo CSV exportado presentan nombres concisos, pero no incluyen un ícono de ayuda (`?`) que aclare la ventana temporal o la fórmula de conversión entre visitas a la carta y aperturas 3D.
+  * **Evidencia:**
+    ![Evidencia HE-03](assets/7.2.2.5-admin-metrics-csv.png)
+  * **Recomendación:** Añadir iconos de información con *tooltips* breves en cada tarjeta KPI del tablero de métricas.
+
+* **HE-04 — Detección automática del idioma preferido del comensal en WebAR**
+  * **Módulo:** Platter WebAR (`webar/app.js`).
+  * **Categoría y Heurística:** *Inclusive Design* — Coincidencia entre el sistema y el mundo real (Severidad: **1 — Problema cosmético**).
+  * **Descripción:** Aunque el visor cumple con el estándar internacional al iniciar en inglés (`en_US`) y ofrecer cambio inmediato a español (`es_419`), los comensales locales que escanean el QR en Lima deben pulsar manualmente el selector para leer las descripciones en español si aún no tienen preferencia guardada.
+  * **Evidencia:**
+    ![Evidencia HE-04](assets/7.2.2.5-ar-viewer-en.png)
+  * **Recomendación:** Mantener `en_US` como idioma base del sistema, pero detectar `navigator.language` en la primera visita del comensal para ofrecer automáticamente su idioma local cuando corresponda.
+
+* **HE-05 — Retroalimentación al interactuar con canales de contacto en el Landing Page**
+  * **Módulo:** Landing Page (`landing/index.html` — Footer y sección de contacto).
+  * **Categoría y Heurística:** *Usability* — Consistencia y estándares (Severidad: **1 — Problema cosmético**).
+  * **Descripción:** En equipos de escritorio que no tienen un cliente de correo predeterminado asociado a enlaces `mailto:`, hacer clic en el correo de soporte puede no generar una acción visible en pantalla.
+  * **Evidencia:**
+    ![Evidencia HE-05](assets/7.2.2.5-landing-footer.png)
+  * **Recomendación:** Complementar el enlace `mailto:` con un botón de *"Copiar correo"* y una notificación tipo *toast* de confirmación.
+
+* **HE-06 — Ausencia de vista previa antes de descargar el PDF de códigos QR**
+  * **Módulo:** Platter Admin (`admin_app` — Gestión de Mesas).
+  * **Categoría y Heurística:** *Information Architecture* — Reconocer antes que recordar (Severidad: **2 — Problema menor**).
+  * **Descripción:** El administrador puede descargar directamente el documento PDF con los códigos QR y el logotipo del restaurante, pero no visualiza previamente cómo quedarán distribuidas las tarjetas en la hoja A4 antes de generar el archivo.
+  * **Evidencia:**
+    ![Evidencia HE-06](assets/7.2.2.5-admin-tables-en.png)
+  * **Recomendación:** Agregar una tarjeta de previsualización esquemática del formato de impresión junto al botón de descarga del PDF.
+
+
 ## 7.4. Video About-the-Product
 
 El video About-the-Product está dirigido a dos públicos: los visitantes de la Landing Page (dueños de restaurantes que evalúan la propuesta) y los usuarios de las aplicaciones (dueños que registran su carta y comensales que la usan en la mesa). El tono es cercano, directo y optimista, el mismo de la Landing ("Tu carta en Realidad Aumentada, creada con una foto"), con lenguaje sencillo y sin tecnicismos.
