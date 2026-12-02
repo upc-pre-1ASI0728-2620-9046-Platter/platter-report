@@ -3335,11 +3335,7 @@ El Sprint 2 tuvo como objetivo cerrar las brechas funcionales, normativas y de c
 
 #### 7.2.2.2. Sprint Backlog 2
 
-El tablero del Sprint 2 consolida la finalización de US20 y las tareas técnicas, normativas y de calidad ejecutadas hasta el tag `v1.0.0` y el commit `eb3c792` en `platter`.
-
-<!-- PENDIENTE IMAGEN: capturar el tablero de Jira del Sprint 2 (assets/7.2.2.2-jira-sprint2-board.png) -->
-
-- **URL del tablero:** [https://marcoanakasone-1789856155139.atlassian.net/jira/software/projects/SCRUM/boards/1](https://marcoanakasone-1789856155139.atlassian.net/jira/software/projects/SCRUM/boards/1)
+El Sprint Backlog 2 consolida la finalización de US20 y las tareas técnicas, normativas y de calidad ejecutadas hasta el tag `v1.0.0` y el commit `eb3c792` en `platter`.
 
 | User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
@@ -3584,8 +3580,6 @@ En el Sprint 2 se completó el despliegue de la versión final **`v1.0.0`** (`eb
 ![GitHub Actions de platter: ejecuciones en verde de CI (eb3c792, bf37b0b, 6c99009) y Keep alive](./assets/7.2.2.7-github-actions.png)
 
 ![Health check en producción de https://platter-api.onrender.com/actuator/health con estado UP](./assets/7.2.2.7-health-check.png)
-
-<!-- PENDIENTE IMAGEN: capturas autenticadas del panel de Render (deploys v1.0.0/eb3c792) y Supabase Table Editor con payment_methods y billing_transactions -->
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
