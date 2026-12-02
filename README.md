@@ -22,7 +22,7 @@ Docente: Rojas Malasquez, Royer Edelwer
 <br><br>
 Producto: Platter
 <br><br>
-Entrega: Tercer Hito - TB2 (Semana 12)
+Entrega: Entrega: Trabajo Final - TF (Semana 15)
 <br><br>
 <br><br>
 <strong>Integrantes</strong>  
@@ -37,7 +37,7 @@ Teves Samaniego, Joan Fernando (U202117303)
 <br><br>
 <br>
 
-**Noviembre - 2026**
+**DIciembre - 2026**
 
 </h3>
 </div>
@@ -50,6 +50,7 @@ Teves Samaniego, Joan Fernando (U202117303)
 | **1.1.0** | 09/10/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Segundo Hito (TP1). Incorporación del Capítulo V (Tactical-Level Software Design con descomposición por capas, diagramas de componentes C4, diagramas de clases y diseño de base de datos para los cuatro Bounded Contexts) y Capítulo VI (Solution UX Design con guías de estilo visual, arquitectura de información, wireframes y mock-ups de Landing Page, y wireframes y diagramas de wireflow para aplicaciones móviles y WebAR). Actualización y avance de Conclusiones y Recomendaciones, ordenamiento formal de Bibliografía bajo estándar APA, y expansión acumulativa de la sección Student Outcome y Project Report Collaboration Insights para el hito TP1. |
 | **1.2.0** | 15/11/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Tercer Hito (TB2). Incorporación de las secciones 6.4.3 (Applications Mock-ups), 6.4.4 (Applications User Flow Diagrams) y 6.5 (Applications Prototyping), y del Capítulo VII (Software Configuration Management, Sprint 1 con planning, backlog y evidencias de desarrollo, pruebas, ejecución, documentación de servicios y despliegue, y Video About-the-Product). Primera versión desplegada de Landing Page, AR Viewer, Platter Admin y Web Services. Actualización de Conclusiones, Recomendaciones, Bibliografía, Anexos, Student Outcome y Project Report Collaboration Insights para el hito TB2. |
 | **1.3.0** | 01/12/2026 | Teves (avance TF1) | Avance del Cuarto Hito (TF1): actualización de Software Configuration Management (7.1) acorde a `platter` `v1.0.0` (`eb3c792`); incorporación del Sprint 2 (7.2.2.1–7.2.2.8) con evidencia de desarrollo, pruebas BDD reales con Cucumber, biblioteca de 27 modelos 3D, US20 (pagos simulados y método enmascarado), exportación CSV, `i18n` (`en_US` por defecto y `es_419`), Swagger UI desplegado en producción, capturas de ejecución en Render y métricas de colaboración en GitHub; actualización de Student Outcome (TF1). |
+| **1.4.0** | 02/12/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Trabajo Final (TF1). Incorporación de la sección 7.3 (Validation Interviews: diseño, registro de entrevistas de validación y evaluación según heurísticas de usabilidad), actualización del Video About-the-Product (7.4), sincronización de la Tabla de Contenidos y consolidación final de Carátula, Conclusiones, Recomendaciones, Anexos y Project Report Collaboration Insights para el cierre del proyecto. |
 
 # Project Report Collaboration Insights
 
@@ -3873,7 +3874,7 @@ La solución se estructura como un monorepo compuesto por los siguientes módulo
 - `admin_app`: Aplicación móvil multiplataforma para administración del restaurante (Flutter / Dart).
 - `backend`: Arquitectura de servicios basada en DDD y Spring Boot 3 con base de datos PostgreSQL y Redis.
 
-### Anexo C. Productos Desplegados y Videos (TB2)
+### Anexo C. Productos Desplegados y Videos (TF)
 
 | Recurso | URL |
 | :--- | :--- |
