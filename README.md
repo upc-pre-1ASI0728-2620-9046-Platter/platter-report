@@ -18,7 +18,7 @@ NRC: 9046
 <br><br>
 Docente: Rojas Malasquez, Royer Edelwer
 <br><br>
-<strong>Informe de Trabajo Final</strong>  a
+<strong>Informe de Trabajo Final</strong> 
 <br><br>
 Producto: Platter
 <br><br>
@@ -37,7 +37,7 @@ Teves Samaniego, Joan Fernando (U202117303)
 <br><br>
 <br>
 
-**DIciembre - 2026**
+**Diciembre - 2026**
 
 </h3>
 </div>
