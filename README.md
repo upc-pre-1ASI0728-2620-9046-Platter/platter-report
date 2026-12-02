@@ -2556,6 +2556,12 @@ La solución tiene dos aplicaciones con las que interactúan directamente los se
 | D04 | Vista AR | Plato a escala 1:1 sobre la mesa con escala bloqueada | US14, US16 |
 | D05 | Visor 3D | Alternativa para dispositivos sin compatibilidad AR | US14 |
 | D06 | Mesa inactiva | Mensaje amigable y enlace al menú general | US13 |
+
+**Platter AR Viewer — Mobile Catalog & Allergen Filter Wireframes (Sprint 2)**
+
+| Menu Catalog Wireframe | Allergen Filter Sheet Wireframe |
+| :---: | :---: |
+| <img src="assets/stitch-wireframe-ar-menu.jpg" alt="Platter AR Viewer Menu Catalog Wireframe" width="260"> | <img src="assets/stitch-wireframe-ar-allergens.jpg" alt="Platter AR Viewer Allergen Filter Wireframe" width="260"> |
  
 Decisiones de diseño: navegación inferior de cuatro destinos en Platter Admin (Inicio, Platos, Mesas, Plan), flujo secuencial paso a paso para el alta de platos, y en AR Viewer una sola pantalla de carta con acceso al AR en máximo 2 toques
 
@@ -2678,6 +2684,12 @@ Los mock-ups aplican la identidad visual y el Design System definidos en la secc
 | A06-M | Ficha manual | La IA falló o tardó más de 5 s. | A05 |
 | A09-E | Rango de mesas no válido | El rango ingresado no es válido. | A09 |
 | D02-V | Sin resultados | Ningún plato cumple los alérgenos excluidos. | D02 |
+
+**Platter AR Viewer — Mobile Catalog & Allergen Filter Mock-ups (Sprint 2)**
+
+| Menu Catalog Mock-up | Allergen Filter Sheet Mock-up |
+| :---: | :---: |
+| <img src="assets/stitch-mockup-ar-menu.jpg" alt="Platter AR Viewer Menu Catalog Mock-up" width="260"> | <img src="assets/stitch-mockup-ar-allergens.jpg" alt="Platter AR Viewer Allergen Filter Mock-up" width="260"> |
 
 ### 6.4.4. Applications User Flow Diagrams
 
