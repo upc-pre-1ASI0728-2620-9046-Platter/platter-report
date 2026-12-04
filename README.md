@@ -22,7 +22,7 @@ Docente: Rojas Malasquez, Royer Edelwer
 <br><br>
 Producto: Platter
 <br><br>
-Entrega: Entrega: Trabajo Final - TF (Semana 15)
+Entrega: Trabajo Final - TF1 (Semana 15)
 <br><br>
 <br><br>
 <strong>Integrantes</strong>  
@@ -50,7 +50,7 @@ Teves Samaniego, Joan Fernando (U202117303)
 | **1.1.0** | 09/10/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Segundo Hito (TP1). Incorporación del Capítulo V (Tactical-Level Software Design con descomposición por capas, diagramas de componentes C4, diagramas de clases y diseño de base de datos para los cuatro Bounded Contexts) y Capítulo VI (Solution UX Design con guías de estilo visual, arquitectura de información, wireframes y mock-ups de Landing Page, y wireframes y diagramas de wireflow para aplicaciones móviles y WebAR). Actualización y avance de Conclusiones y Recomendaciones, ordenamiento formal de Bibliografía bajo estándar APA, y expansión acumulativa de la sección Student Outcome y Project Report Collaboration Insights para el hito TP1. |
 | **1.2.0** | 15/11/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Tercer Hito (TB2). Incorporación de las secciones 6.4.3 (Applications Mock-ups), 6.4.4 (Applications User Flow Diagrams) y 6.5 (Applications Prototyping), y del Capítulo VII (Software Configuration Management, Sprint 1 con planning, backlog y evidencias de desarrollo, pruebas, ejecución, documentación de servicios y despliegue, y Video About-the-Product). Primera versión desplegada de Landing Page, AR Viewer, Platter Admin y Web Services. Actualización de Conclusiones, Recomendaciones, Bibliografía, Anexos, Student Outcome y Project Report Collaboration Insights para el hito TB2. |
 | **1.3.0** | 01/12/2026 | Teves (avance TF1) | Avance del Cuarto Hito (TF1): actualización de Software Configuration Management (7.1) acorde a `platter` `v1.0.0` (`eb3c792`); incorporación del Sprint 2 (7.2.2.1–7.2.2.8) con evidencia de desarrollo, pruebas BDD reales con Cucumber, biblioteca de 27 modelos 3D, US20 (pagos simulados y método enmascarado), exportación CSV, `i18n` (`en_US` por defecto y `es_419`), Swagger UI desplegado en producción, capturas de ejecución en Render y métricas de colaboración en GitHub; actualización de Student Outcome (TF1). |
-| **1.4.0** | 02/12/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Trabajo Final (TF1). Incorporación de la sección 7.3 (Validation Interviews: diseño, registro de entrevistas de validación y evaluación según heurísticas de usabilidad), actualización del Video About-the-Product (7.4), sincronización de la Tabla de Contenidos y consolidación final de Carátula, Conclusiones, Recomendaciones, Anexos y Project Report Collaboration Insights para el cierre del proyecto. |
+| **1.4.0** | 02/12/2026 | Alvarado, Duran, Nakasone, Teves | Entrega del Trabajo Final (TF1). Incorporación de la sección 7.3 (Validation Interviews: diseño, registro de entrevistas de validación y evaluación según heurísticas de usabilidad), actualización del Video About-the-Product (7.4), incorporación del Video About-the-Team, sincronización de la Tabla de Contenidos y consolidación final de Carátula, Conclusiones, Recomendaciones, Anexos y Project Report Collaboration Insights para el cierre del proyecto. |
 
 # Project Report Collaboration Insights
 
@@ -177,6 +177,7 @@ El equipo mantuvo una participación activa y equitativa en la redacción, diagr
   - [7.4. Video About-the-Product](#74-video-about-the-product)
 - [Conclusiones](#conclusiones)
 - [Recomendaciones](#recomendaciones)
+- [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
 
@@ -3827,6 +3828,16 @@ El video About-the-Product está dirigido a dos públicos: los visitantes de la 
 
 8. **Resolución de hallazgos de usabilidad y escalamiento productivo post-académico (TF):** A partir de los resultados obtenidos en las pruebas de validación y la evaluación heurística del producto final, se recomienda priorizar en una siguiente iteración la corrección de los hallazgos identificados (`HE-01` a `HE-06`), optimizar los tiempos de respuesta inicial migrando desde instancias gratuitas con suspensión por inactividad hacia servicios de cómputo continuo, e integrar una pasarela de pagos real con certificación PCI-DSS junto con analítica avanzada de conversión para acompañar el crecimiento comercial de Platter.
 
+# Video About-the-Team
+
+El video About-the-Team resume el proceso de trabajo del equipo Platter durante el ciclo de vida del proyecto e incluye el testimonio de cada integrante sobre las actividades realizadas y las competencias desarrolladas.
+
+- **URL YouTube:** [https://youtu.be/wNYfZSF7XOs](https://youtu.be/wNYfZSF7XOs)
+
+[![Video About-the-Team de Platter](https://img.youtube.com/vi/wNYfZSF7XOs/maxresdefault.jpg)](https://youtu.be/wNYfZSF7XOs)
+
+*Cuadro representativo del video About-the-Team (clic para verlo en YouTube).*
+
 # Bibliografía
 
 <div style="text-align: justify">
@@ -3901,3 +3912,4 @@ La solución se estructura como un monorepo compuesto por los siguientes módulo
 | Documentación OpenAPI (Swagger UI) | https://platter-api.onrender.com/swagger-ui/index.html |
 | Contrato de la API | https://github.com/upc-pre-1ASI0728-2620-9046-Platter/platter/blob/main/docs/api-contract.md |
 | Video About-the-Product | https://youtu.be/uo1fP-3kjl4 |
+| Video About-the-Team | https://youtu.be/wNYfZSF7XOs |
